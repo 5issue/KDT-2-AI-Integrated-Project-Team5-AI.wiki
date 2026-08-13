@@ -57,6 +57,7 @@ Git, Github, Macbook terminal, ai coding tool (생략)
 
 #### 클라우드 네이티브
 * [가상화, 컨테이너, Docker](Wiki_Docker)
+* [쿠버네티스 k8s](Wiki_Kubernetes)
 
 #### 모델 훈련
 기본: python, numpy, pandas, Seaborn 등 기본 데이터분석 라이브러리 생략
@@ -65,3 +66,6 @@ Git, Github, Macbook terminal, ai coding tool (생략)
 #### 모델 배포
 * [HuggingFace InferenceClient, Endpoint, Langsmith 모니터링](Wiki_MODEL_Deploy_Huggingface)
 * [LLM 서빙 추론 엔진](Wiki_MODEL_Inference_Engine)
+
+#### RAG 및 agent 프레임워크
+* [RAG 및 Langchain 등 구현 가이드](Wiki_RAG_Langchain)
