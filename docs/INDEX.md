@@ -40,6 +40,8 @@
   Agentic RAG 패턴(단일 에이전트 vs multi-agent), 프레임워크, 라우팅, tool 설계, 메모리
 - [deep-02-grocery-chatbot-engineering.md](research/deep-02-grocery-chatbot-engineering.md) —
   DoorDash/Instacart/Uber/Rufus 구현 상세, Recipe-to-Cart, 대체재 추천, 재고 grounding
+- [deep-02b-evidence-reliability.md](research/deep-02b-evidence-reliability.md) —
+  (부록) 위 근거의 신뢰도 등급 재구성 + 2주 내 기술 검증 제안
 - [deep-03-safety-regulation-guardrails.md](research/deep-03-safety-regulation-guardrails.md) —
   식품표시광고법·AI기본법·알레르겐 22종·소비기한, 가드레일 프레임워크, 설계 권고 12항
 - [deep-04-pgvector-rag-stack.md](research/deep-04-pgvector-rag-stack.md) —
