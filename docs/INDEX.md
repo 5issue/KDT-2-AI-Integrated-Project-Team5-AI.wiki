@@ -7,10 +7,10 @@
 | 영역 | 위치 | 상태 |
 |---|---|---|
 | 미분류 투척함 | `inbox/` | 비어 있음 (정상 상태. 들어오면 Agent가 ingest) |
-| 프로젝트 이해·기획 | `docs/product/` | 1건 |
-| 리서치 | `docs/research/` | 5건 |
+| 프로젝트 이해·기획 | `docs/product/` | 2건 |
+| 리서치 | `docs/research/` | 12건 |
 | Architecture 이해·설계 분석 | `docs/architecture/` | 없음 (필요 시 생성) |
-| 개인 판단 기록 | `docs/decisions/` | 없음 (필요 시 생성) |
+| 개인 판단 기록 | `docs/decisions/` | 1건 |
 
 폴더는 실제 문서가 생길 때 만든다. 문서를 추가하면 이 INDEX에 한 줄 등록한다.
 
@@ -18,6 +18,15 @@
 
 - [kurly-ai-food-assistant-overview.md](product/kurly-ai-food-assistant-overview.md) —
   컬리 AI 푸드 어시스턴트 기술 개요(팀 공유 초안 사본). **내 담당: ② AI 챗봇(AgenticRAG)**
+- [basket-copilot-proposal-draft.md](product/basket-copilot-proposal-draft.md) —
+  '완성 장바구니 AI 코파일럿' 제안 초안 (**리서치 에이전트 생성, 사용자 검토 대기** —
+  사용자 작성 아님)
+
+## Decisions (개인 판단 기록)
+
+- [2026-08-13-chatbot-problem-evidence-ai-decision.md](decisions/2026-08-13-chatbot-problem-evidence-ai-decision.md) —
+  챗봇 방향 **권고안(사용자 결정 대기)**. 딥리서치를 "문제 → 근거 신뢰도 → AI 해결 방식"으로
+  재구성 + 코파일럿 초안 검증 소견 + 다음 단계 3건 (deep-02b의 정리본)
 
 ## Research
 

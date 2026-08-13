@@ -19,8 +19,14 @@ main (clean)
 - 2026-08-13: inbox 리서치 4건 ingest 완료 → `docs/research/` + SYNTHESIS 노트
 - 2026-08-13: AgenticRAG 챗봇 딥리서치 5건 완료 → `docs/research/deep-01~05`,
   종합·권고 아키텍처 v0는 `docs/research/deep-00-SYNTHESIS-chatbot-design.md`
+- 2026-08-13: 리서치 에이전트가 추가 산출물 2건 생성 — ① 딥리서치를 "문제→근거 신뢰도→
+  AI 해결 방식" 구조로 재구성한 권고안(`docs/decisions/2026-08-13-chatbot-problem-evidence-ai-decision.md`,
+  deep-02b의 정리본), ② '완성 장바구니 코파일럿' 제안 초안(`docs/product/basket-copilot-proposal-draft.md`).
+  **주의: 둘 다 에이전트 산출물이며 사용자가 작성·확정한 것이 아님.** 최초 저장 시
+  "사용자(수범) 작성/제시"로 잘못 표기된 것을 교정했음 — 두 문서 모두 사용자 검토 대기.
 - 사용자는 Gemini에서도 별도 리서치를 받을 예정 → 도착하면 inbox로 들어올 것
-- **다음 세션 시작점: deep-00-SYNTHESIS의 "다음 논의 안건" 6개를 사용자와 결정**
+- **다음 세션 시작점: deep-00-SYNTHESIS의 논의 안건 6개 + decisions 권고안의 "다음 단계"
+  3건을 사용자와 검토·결정**
 
 ## Relevant repo files
 
