@@ -1,49 +1,45 @@
 # 🚀 kdt 2기 실무 프로젝트 — 환경 세팅 가이드
 
 > **대상:** 린팅·포맷팅·커밋 훅 설정이 처음인 팀원
-> **목표:** conda + uv + pre-commit 기반의 재현 가능한 Python AI 개발 환경 구축 및 GitHub 첫 푸시
+> **목표:** uv 기반의 재현 가능한 Python AI 개발 환경 구축 및 GitHub 첫 푸시
 
 ---
 
 ## 목차
 
-1. [전제 조건 — 사전 설치](#1-전제-조건--사전-설치)
-2. [프로젝트 클론 및 Conda 환경 생성](#2-프로젝트-클론-및-conda-환경-생성)
-3. [uv 설치 및 의존성 동기화](#3-uv-설치-및-의존성-동기화)
-4. [린터·포맷터 — Ruff](#4-린터포맷터--ruff)
-5. [환경변수 관리 — python-dotenv](#5-환경변수-관리--python-dotenv)
-6. [커밋 훅 — pre-commit](#6-커밋-훅--pre-commit)
-7. [GitHub 첫 푸시 절차](#7-github-첫-푸시-절차)
-8. [일상적인 개발 워크플로](#8-일상적인-개발-워크플로)
-9. [자주 묻는 질문 (FAQ)](#9-자주-묻는-질문-faq)
+1. [[전제 조건 — 사전 설치](https://claude.ai/chat/bce27673-9fcf-4281-a964-f92fda49ab09#1-%EC%A0%84%EC%A0%9C-%EC%A1%B0%EA%B1%B4--%EC%82%AC%EC%A0%84-%EC%84%A4%EC%B9%98)](#1-전제-조건--사전-설치)
+2. [[프로젝트 클론 및 uv 가상환경 생성](https://claude.ai/chat/bce27673-9fcf-4281-a964-f92fda49ab09#2-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%81%B4%EB%A1%A0-%EB%B0%8F-uv-%EA%B0%80%EC%83%81%ED%99%98%EA%B2%BD-%EC%83%9D%EC%84%B1)](#2-프로젝트-클론-및-uv-가상환경-생성)
+3. [[의존성 동기화](https://claude.ai/chat/bce27673-9fcf-4281-a964-f92fda49ab09#3-%EC%9D%98%EC%A1%B4%EC%84%B1-%EB%8F%99%EA%B8%B0%ED%99%94)](#3-의존성-동기화)
+4. [[린터·포맷터 — Ruff](https://claude.ai/chat/bce27673-9fcf-4281-a964-f92fda49ab09#4-%EB%A6%B0%ED%84%B0%ED%8F%AC%EB%A7%B7%ED%84%B0--ruff)](#4-린터포맷터--ruff)
+5. [[환경변수 관리 — python-dotenv](https://claude.ai/chat/bce27673-9fcf-4281-a964-f92fda49ab09#5-%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98-%EA%B4%80%EB%A6%AC--python-dotenv)](#5-환경변수-관리--python-dotenv)
+6. [[커밋 훅 — pre-commit](https://claude.ai/chat/bce27673-9fcf-4281-a964-f92fda49ab09#6-%EC%BB%A4%EB%B0%8B-%ED%9B%85--pre-commit)](#6-커밋-훅--pre-commit)
+7. [[GitHub 첫 푸시 절차](https://claude.ai/chat/bce27673-9fcf-4281-a964-f92fda49ab09#7-github-%EC%B2%AB-%ED%91%B8%EC%8B%9C-%EC%A0%88%EC%B0%A8)](#7-github-첫-푸시-절차)
+8. [[일상적인 개발 워크플로](https://claude.ai/chat/bce27673-9fcf-4281-a964-f92fda49ab09#8-%EC%9D%BC%EC%83%81%EC%A0%81%EC%9D%B8-%EA%B0%9C%EB%B0%9C-%EC%9B%8C%ED%81%AC%ED%94%8C%EB%A1%9C)](#8-일상적인-개발-워크플로)
+9. [[자주 묻는 질문 (FAQ)](https://claude.ai/chat/bce27673-9fcf-4281-a964-f92fda49ab09#9-%EC%9E%90%EC%A3%BC-%EB%AC%BB%EB%8A%94-%EC%A7%88%EB%AC%B8-faq)](#9-자주-묻는-질문-faq)
 
 ---
 
 ## 1. 전제 조건 — 사전 설치
 
-아래 도구들이 시스템에 설치되어 있어야 합니다.
+아래 도구들이 시스템에 설치되어 있어야 합니다. 본 가이드에서는 Python 인터프리터 관리와 패키지 관리를 모두 uv 하나로 처리하므로, Conda(Miniconda)는 별도로 설치할 필요가 없습니다.
 
-### 1-1. Conda (Miniconda 권장)
+### 1-1. uv 설치
 
-Conda는 Python 인터프리터 버전 자체를 프로젝트별로 격리하는 데 사용합니다.
-
-```bash
-# macOS/Linux — Miniconda 설치 스크립트 다운로드 및 실행
-curl -LO https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
-bash Miniconda3-latest-Linux-x86_64.sh
-
-# 설치 후 셸 재시작 또는 아래 명령 실행
-source ~/.bashrc   # bash
-source ~/.zshrc    # zsh
-```
-
-> **Windows 사용자:** [Miniconda 공식 페이지](https://docs.conda.io/en/latest/miniconda.html)에서 `.exe` 인스톨러를 다운로드하여 실행하세요.
-
-설치 확인:
+uv는 Python 인터프리터 설치, 가상환경 생성, 패키지 관리, 스크립트 실행을 모두 담당하는 도구입니다.
 
 ```bash
-conda --version
-# 예: conda 24.x.x
+# macOS / Linux
+curl -LsSf https://astral.sh/uv/install.sh | sh
+
+# 설치 후 PATH 적용 (터미널 재시작 또는 아래 실행)
+source $HOME/.local/bin/env
+
+# Windows (PowerShell)
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+
+# 설치 확인
+uv --version
+# uv 0.x.x
 ```
 
 ### 1-2. Git
@@ -61,7 +57,7 @@ git --version
 
 ---
 
-## 2. 프로젝트 클론 및 Conda 환경 생성
+## 2. 프로젝트 클론 및 uv 가상환경 생성
 
 ### 2-1. 저장소 클론
 
@@ -70,80 +66,41 @@ git clone https://github.com/<your-org>/<your-repo>.git
 cd <your-repo>
 ```
 
-### 2-2. Conda 환경 생성
+### 2-2. uv를 이용한 Python 3.11 설치
 
-프로젝트 루트의 `environment.yml`을 사용하여 Conda 환경을 생성합니다.
-
-```bash
-conda env create -f environment.yml
-```
-
-`environment.yml` 파일 내용 (이 파일은 이미 저장소에 포함되어 있습니다):
-
-```yaml
-# environment.yml
-name: kdt-ai-2-hands-on-experience
-channels:
-  - defaults
-  - conda-forge
-dependencies:
-  - python=3.11
-  - pip
-```
-
-> **핵심 원칙:** Conda는 Python 버전 고정에만 사용하고, 패키지 설치는 전부 `uv`로 처리합니다.
-> Conda와 pip를 혼용하면 의존성 충돌이 발생할 수 있으므로 이 규칙을 반드시 지켜 주세요.
-
-### 2-3. Conda 환경 활성화
+uv는 시스템에 Python이 없어도 필요한 버전을 자체적으로 다운로드하여 관리할 수 있습니다.
 
 ```bash
-conda activate kdt-ai-2-hands-on-experience
+uv python install 3.11
 
-# 활성화 확인 — 프롬프트 앞에 (kdt-ai-2-hands-on-experience)가 표시되어야 함
-# (kdt-ai-2-hands-on-experience) user@machine:~/your-repo$
-python --version
-# Python 3.11.x
+# 설치된 Python 버전 목록 확인
+uv python list
 ```
 
----
+### 2-3. 가상환경 생성 및 활성화
 
-## 3. uv 설치 및 의존성 동기화
-
-uv는 pip보다 10–100배 빠른 Python 패키지 관리자입니다. 가상환경 생성, 패키지 설치, 스크립트 실행을 모두 담당합니다.
-
-### 3-1. uv 설치
+프로젝트 루트에 단일 가상환경(`.venv`)을 생성합니다.
 
 ```bash
-# macOS / Linux
-curl -LsSf https://astral.sh/uv/install.sh | sh
-
-# 설치 후 PATH 적용 (터미널 재시작 또는 아래 실행)
-source $HOME/.local/bin/env
-
-# Windows (PowerShell)
-powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
-
-# 설치 확인
-uv --version
-# uv 0.x.x
-```
-
-### 3-2. uv 가상환경 생성 (Conda 환경 내부)
-
-> Conda 환경이 활성화된 상태에서 실행합니다.
-
-```bash
-# Conda Python을 사용하는 uv 가상환경 생성
-uv venv --python $(which python)
+# Python 3.11 기반 가상환경 생성
+uv venv --python 3.11
 
 # 가상환경 활성화
 source .venv/bin/activate        # macOS/Linux
 .venv\Scripts\activate           # Windows
+
+# 활성화 확인 — 프롬프트 앞에 (.venv)가 표시되어야 함
+python --version
+# Python 3.11.x
 ```
 
-> 이후 모든 `uv` 명령은 이 가상환경에 자동으로 설치됩니다.
+> **핵심 원칙:** Python 버전 고정과 패키지 설치를 모두 uv 하나로 처리합니다. 이전에 사용하던 Conda 환경(`environment.yml`)은 더 이상 필요하지 않으며, 저장소에 해당 파일이 남아 있다면 삭제해도 무방합니다.
 
-### 3-3. 의존성 동기화 (처음 세팅 시 필수)
+---
+
+## 3. 의존성 동기화
+
+### 3-1. 처음 세팅 시 필수 명령
 
 저장소를 클론한 후 가장 먼저 실행해야 하는 명령입니다.
 
@@ -153,7 +110,7 @@ uv sync
 
 `uv sync`는 `pyproject.toml`과 `uv.lock`에 기록된 정확한 버전으로 패키지를 설치합니다. 팀 전체가 동일한 환경을 보장하는 핵심 명령입니다.
 
-### 3-4. 패키지 추가 방법
+### 3-2. 패키지 추가 방법
 
 ```bash
 # 프로덕션 의존성 추가
@@ -182,7 +139,7 @@ Ruff는 Black(포맷터), isort(임포트 정렬), Flake8(린터)을 하나로 �
 ```toml
 [tool.ruff]
 line-length = 88
-target-version = "py312"
+target-version = "py311"
 
 [tool.ruff.lint]
 # E: pycodestyle 오류, F: Pyflakes, I: isort, N: Naming, W: Warning
@@ -193,6 +150,8 @@ ignore = []
 quote-style = "double"
 indent-style = "space"
 ```
+
+> `target-version`은 실제 사용하는 Python 버전(3.11)에 맞춰 `py311`로 지정합니다.
 
 ### 4-2. 수동 실행 방법
 
@@ -346,7 +305,7 @@ git commit -m "feat: add transformer encoder"  # 이번엔 통과
 ## 7. GitHub 첫 푸시 절차
 
 > 이 섹션은 **프로젝트를 처음 생성하는 담당자**가 따라야 하는 절차입니다.
-> 팀원들은 [2번 섹션](#2-프로젝트-클론-및-conda-환경-생성)부터 시작하세요.
+> 팀원들은 [[2번 섹션](https://claude.ai/chat/bce27673-9fcf-4281-a964-f92fda49ab09#2-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%81%B4%EB%A1%A0-%EB%B0%8F-uv-%EA%B0%80%EC%83%81%ED%99%98%EA%B2%BD-%EC%83%9D%EC%84%B1)](#2-프로젝트-클론-및-uv-가상환경-생성)부터 시작하세요.
 
 ### 7-1. 프로젝트 스캐폴딩
 
@@ -378,20 +337,6 @@ touch tests/__init__.py
 ```
 
 ### 7-3. 필수 설정 파일 생성
-
-**environment.yml** (Conda 환경 정의):
-
-```bash
-cat > environment.yml << 'EOF'
-name: kdt-ai-2-hands-on-experience
-channels:
-  - defaults
-  - conda-forge
-dependencies:
-  - python=3.11
-  - pip
-EOF
-```
 
 **.gitignore** 생성:
 
@@ -454,14 +399,14 @@ HF_TOKEN=
 EOF
 ```
 
-**pyproject.toml** 업데이트 (Ruff 설정 추가):
+**pyproject.toml** 업데이트 (Python 버전 고정 및 Ruff 설정 추가):
 
 ```toml
 [project]
 name = "project name"
 version = "0.1.0"
 description = "Team AI Project"
-requires-python = ">=3.11"
+requires-python = "==3.11.*"
 dependencies = []
 
 [project.optional-dependencies]
@@ -475,7 +420,7 @@ dev = [
 
 [tool.ruff]
 line-length = 88
-target-version = "py312"
+target-version = "py311"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "N", "W"]
@@ -488,6 +433,8 @@ indent-style = "space"
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 ```
+
+> `requires-python`을 `"==3.11.*"`로 명시해 두면, 팀원이 `uv sync`를 실행할 때 uv가 자동으로 Python 3.11을 확인·설치하고 이를 벗어난 버전과의 혼용을 방지합니다.
 
 **.pre-commit-config.yaml** 생성:
 
@@ -514,15 +461,14 @@ repos:
 EOF
 ```
 
-### 7-4. Conda 환경 생성 및 의존성 설치
+### 7-4. 가상환경 생성 및 의존성 설치
 
 ```bash
-# Conda 환경 생성
-conda env create -f environment.yml
-conda activate team-ai
+# Python 3.11 설치 (아직 설치되어 있지 않은 경우)
+uv python install 3.11
 
-# uv 가상환경 생성 및 의존성 설치
-uv venv --python $(which python)
+# 가상환경 생성
+uv venv --python 3.11
 source .venv/bin/activate
 
 # 개발 의존성 설치
@@ -568,13 +514,10 @@ git push -u origin main
 ### 작업 시작
 
 ```bash
-# 1. Conda 환경 활성화
-conda activate kdt-ai-2-hands-on-experience
-
-# 2. uv 가상환경 활성화
+# 1. 가상환경 활성화
 source .venv/bin/activate
 
-# 3. 최신 코드 받기 및 의존성 동기화
+# 2. 최신 코드 받기 및 의존성 동기화
 git config --global pull.rebase false # 최초 1번 merge vs rebase 세팅 선택하세요.
 git pull origin main
 uv sync
@@ -620,8 +563,11 @@ Ruff가 파일을 수정했지만 스테이징되지 않은 상태이기 때문�
 **Q. `uv.lock` 파일을 Git에 포함해야 하나요?**
 반드시 포함해야 합니다. `uv.lock`은 팀 전체가 동일한 패키지 버전을 사용하도록 보장하는 핵심 파일입니다.
 
-**Q. Conda와 uv를 함께 쓰는 이유는 무엇인가요?**
-Conda는 Python 인터프리터 버전을 시스템 레벨에서 안정적으로 고정하는 데 강점이 있고, uv는 Python 패키지 설치 속도와 의존성 해결 성능이 매우 뛰어납니다. 두 도구의 장점을 각각 활용하는 구성입니다. 그러나 최근에는 uv로 파이썬 환경을 고정하는 전략도 많이 쓰는걸로 알고 있습니다.
+**Q. Conda 없이 uv만으로 Python 버전을 안정적으로 고정할 수 있나요?**
+가능합니다. `uv python install 3.11`로 특정 버전을 설치하고, `pyproject.toml`의 `requires-python`에 해당 버전을 명시하면, `uv sync`나 `uv venv` 실행 시 uv가 지정된 버전을 자동으로 확인·설치합니다. 이 방식은 시스템 전역 Python 환경을 건드리지 않으며, 프로젝트별로 완전히 격리된 인터프리터를 사용할 수 있습니다.
+
+**Q. 기존에 Conda 환경(`environment.yml`)을 사용하던 팀원은 어떻게 전환하나요?**
+기존 Conda 환경을 비활성화(`conda deactivate`)한 후, 본 문서의 2장 절차에 따라 `uv python install 3.11`과 `uv venv --python 3.11`로 새 가상환경을 생성하면 됩니다. `environment.yml` 파일은 더 이상 필요하지 않으므로 저장소에서 제거해도 됩니다.
 
 ---
 
