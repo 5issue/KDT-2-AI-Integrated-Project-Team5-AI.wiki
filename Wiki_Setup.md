@@ -9,13 +9,13 @@
 
 1. [전제 조건 — 사전 설치](#1-전제-조건--사전-설치)
 2. [프로젝트 클론 및 uv 가상환경 생성](#2-프로젝트-클론-및-uv-가상환경-생성)
-3. [[의존성 동기화](https://claude.ai/chat/bce27673-9fcf-4281-a964-f92fda49ab09#3-%EC%9D%98%EC%A1%B4%EC%84%B1-%EB%8F%99%EA%B8%B0%ED%99%94)](#3-의존성-동기화)
-4. [[린터·포맷터 — Ruff](https://claude.ai/chat/bce27673-9fcf-4281-a964-f92fda49ab09#4-%EB%A6%B0%ED%84%B0%ED%8F%AC%EB%A7%B7%ED%84%B0--ruff)](#4-린터포맷터--ruff)
-5. [[환경변수 관리 — python-dotenv](https://claude.ai/chat/bce27673-9fcf-4281-a964-f92fda49ab09#5-%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98-%EA%B4%80%EB%A6%AC--python-dotenv)](#5-환경변수-관리--python-dotenv)
-6. [[커밋 훅 — pre-commit](https://claude.ai/chat/bce27673-9fcf-4281-a964-f92fda49ab09#6-%EC%BB%A4%EB%B0%8B-%ED%9B%85--pre-commit)](#6-커밋-훅--pre-commit)
-7. [[GitHub 첫 푸시 절차](https://claude.ai/chat/bce27673-9fcf-4281-a964-f92fda49ab09#7-github-%EC%B2%AB-%ED%91%B8%EC%8B%9C-%EC%A0%88%EC%B0%A8)](#7-github-첫-푸시-절차)
-8. [[일상적인 개발 워크플로](https://claude.ai/chat/bce27673-9fcf-4281-a964-f92fda49ab09#8-%EC%9D%BC%EC%83%81%EC%A0%81%EC%9D%B8-%EA%B0%9C%EB%B0%9C-%EC%9B%8C%ED%81%AC%ED%94%8C%EB%A1%9C)](#8-일상적인-개발-워크플로)
-9. [[자주 묻는 질문 (FAQ)](https://claude.ai/chat/bce27673-9fcf-4281-a964-f92fda49ab09#9-%EC%9E%90%EC%A3%BC-%EB%AC%BB%EB%8A%94-%EC%A7%88%EB%AC%B8-faq)](#9-자주-묻는-질문-faq)
+3. [의존성 동기화](#3-의존성-동기화)
+4. [린터·포맷터 — Ruff](#4-린터포맷터--ruff)
+5. [환경변수 관리 — python-dotenv](#5-환경변수-관리--python-dotenv)
+6. [커밋 훅 — pre-commit](https://claude.ai/chat/bce27673-9fcf-4281-a964-f92fda49ab09#6-%EC%BB%A4%EB%B0%8B-%ED%9B%85--pre-commit)](#6-커밋-훅--pre-commit)
+7. [GitHub 첫 푸시 절차](#7-github-첫-푸시-절차)
+8. [일상적인 개발 워크플로](#8-일상적인-개발-워크플로)
+9. [자주 묻는 질문 (FAQ)](#9-자주-묻는-질문-faq)
 
 ---
 
