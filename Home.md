@@ -54,6 +54,7 @@ Git, Github, Macbook terminal, ai coding tool (생략)
 
 #### 인프라와 CI/CD
 * [Github Action](Wiki_githubaction)
+* [AWS와 클라우드](Wiki_AWS)
 
 #### 클라우드 네이티브
 * [가상화, 컨테이너, Docker](Wiki_Docker)
@@ -63,7 +64,7 @@ Git, Github, Macbook terminal, ai coding tool (생략)
 기본: python, numpy, pandas, Seaborn 등 기본 데이터분석 라이브러리 생략
 * [Pytorch, HuggingFace](Wiki_Model_Training_Pytorch_HuggingFace)
 
-#### 모델 배포
+#### 모델 배포 (GPU 서버 서빙 포함?)
 * [HuggingFace InferenceClient, Endpoint, Langsmith 모니터링](Wiki_MODEL_Deploy_Huggingface)
 * [LLM 서빙 추론 엔진](Wiki_MODEL_Inference_Engine)
 
