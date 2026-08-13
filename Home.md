@@ -51,7 +51,6 @@ Git, Github, Macbook terminal, ai coding tool (생략)
 
 #### 앱
 * [Android_IOS](Wiki_Android_IOS)
-* [Capacitor](Wiki_MODEL_Deploy_Capacitor)
 
 #### 인프라와 CI/CD
 * [Github Action](Wiki_githubaction)
@@ -60,6 +59,8 @@ Git, Github, Macbook terminal, ai coding tool (생략)
 * [가상화, 컨테이너, Docker](Wiki_Docker)
 
 #### 모델 훈련
+기본: python, numpy, pandas, Seaborn 등 기본 데이터분석 라이브러리 생략
+* [Pytorch, HuggingFace](Wiki_Model_Training_Pytorch_HuggingFace)
 
 #### 모델 배포
 * [HuggingFace InferenceClient, Endpoint, Langsmith 모니터링](Wiki_MODEL_Deploy_Huggingface)
