@@ -7,8 +7,8 @@
 
 ## 목차
 
-1. [[전제 조건 — 사전 설치](https://claude.ai/chat/bce27673-9fcf-4281-a964-f92fda49ab09#1-%EC%A0%84%EC%A0%9C-%EC%A1%B0%EA%B1%B4--%EC%82%AC%EC%A0%84-%EC%84%A4%EC%B9%98)](#1-전제-조건--사전-설치)
-2. [[프로젝트 클론 및 uv 가상환경 생성](https://claude.ai/chat/bce27673-9fcf-4281-a964-f92fda49ab09#2-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%81%B4%EB%A1%A0-%EB%B0%8F-uv-%EA%B0%80%EC%83%81%ED%99%98%EA%B2%BD-%EC%83%9D%EC%84%B1)](#2-프로젝트-클론-및-uv-가상환경-생성)
+1. [전제 조건 — 사전 설치](#1-전제-조건--사전-설치)
+2. [프로젝트 클론 및 uv 가상환경 생성](#2-프로젝트-클론-및-uv-가상환경-생성)
 3. [[의존성 동기화](https://claude.ai/chat/bce27673-9fcf-4281-a964-f92fda49ab09#3-%EC%9D%98%EC%A1%B4%EC%84%B1-%EB%8F%99%EA%B8%B0%ED%99%94)](#3-의존성-동기화)
 4. [[린터·포맷터 — Ruff](https://claude.ai/chat/bce27673-9fcf-4281-a964-f92fda49ab09#4-%EB%A6%B0%ED%84%B0%ED%8F%AC%EB%A7%B7%ED%84%B0--ruff)](#4-린터포맷터--ruff)
 5. [[환경변수 관리 — python-dotenv](https://claude.ai/chat/bce27673-9fcf-4281-a964-f92fda49ab09#5-%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98-%EA%B4%80%EB%A6%AC--python-dotenv)](#5-환경변수-관리--python-dotenv)
