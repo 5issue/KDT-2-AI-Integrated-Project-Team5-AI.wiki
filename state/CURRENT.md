@@ -17,10 +17,10 @@ main (clean)
 ## Working on
 
 - 2026-08-13: inbox 리서치 4건 ingest 완료 → `docs/research/` + SYNTHESIS 노트
-- 2026-08-13: AgenticRAG 챗봇 딥리서치 진행 중 (5개 축: ①Agentic RAG 아키텍처 패턴,
-  ②글로벌 식품 챗봇 엔지니어링 구현 상세, ③식품 안전·규제·가드레일(한국),
-  ④PostgreSQL+pgvector RAG 스택, ⑤평가·비용 통제) → 완료 시 `docs/research/`에 저장 예정
+- 2026-08-13: AgenticRAG 챗봇 딥리서치 5건 완료 → `docs/research/deep-01~05`,
+  종합·권고 아키텍처 v0는 `docs/research/deep-00-SYNTHESIS-chatbot-design.md`
 - 사용자는 Gemini에서도 별도 리서치를 받을 예정 → 도착하면 inbox로 들어올 것
+- **다음 세션 시작점: deep-00-SYNTHESIS의 "다음 논의 안건" 6개를 사용자와 결정**
 
 ## Relevant repo files
 
@@ -46,9 +46,9 @@ main (clean)
 
 ## Next
 
-1. 딥리서치 5건 완료 → 종합해 `docs/research/`에 저장, INDEX 등록
-2. Gemini 리서치 도착 시 inbox ingest
-3. **사용자와 함께**: 챗봇 아키텍처 설계 확정 → repo에 구현 시작 (여기부터는 단독 진행 금지,
+1. Gemini 리서치 도착 시 inbox ingest → deep-00-SYNTHESIS와 대조·병합
+2. **사용자와 함께**: deep-00의 논의 안건 6개 결정(프레임워크/DB 호스팅/임베딩/데이터 확보/
+   MVP 범위) → 챗봇 아키텍처 확정 → repo에 구현 시작 (여기부터는 단독 진행 금지,
    사용자가 "다음 작업은 함께 진행하자"고 명시함)
 
 ## Open questions

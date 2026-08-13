@@ -32,6 +32,21 @@
 - [global-food-chatbot-benchmark.md](research/global-food-chatbot-benchmark.md) —
   글로벌 식품 챗봇 벤치마크(DoorDash·Albertsons·Instacart 등) + 패턴 라이브러리
 
+### 딥리서치 (2026-08-13, Claude 수행 — 챗봇 설계용)
+
+- [deep-00-SYNTHESIS-chatbot-design.md](research/deep-00-SYNTHESIS-chatbot-design.md) —
+  **먼저 읽을 것.** 5개 축 교차 종합 + 통합 권고 아키텍처 v0 + 다음 논의 안건
+- [deep-01-agentic-rag-architecture.md](research/deep-01-agentic-rag-architecture.md) —
+  Agentic RAG 패턴(단일 에이전트 vs multi-agent), 프레임워크, 라우팅, tool 설계, 메모리
+- [deep-02-grocery-chatbot-engineering.md](research/deep-02-grocery-chatbot-engineering.md) —
+  DoorDash/Instacart/Uber/Rufus 구현 상세, Recipe-to-Cart, 대체재 추천, 재고 grounding
+- [deep-03-safety-regulation-guardrails.md](research/deep-03-safety-regulation-guardrails.md) —
+  식품표시광고법·AI기본법·알레르겐 22종·소비기한, 가드레일 프레임워크, 설계 권고 12항
+- [deep-04-pgvector-rag-stack.md](research/deep-04-pgvector-rag-stack.md) —
+  pgvector 규모 한계·하이브리드 검색·한국어 임베딩/FTS·스키마 예시
+- [deep-05-evaluation-cost-control.md](research/deep-05-evaluation-cost-control.md) —
+  평가 프레임워크·LLM-judge 보정·A/B 설계·모델 단가/캐싱·월 비용 산정
+
 ## Repository
 
 - Team Repository: `../oish-repo`
