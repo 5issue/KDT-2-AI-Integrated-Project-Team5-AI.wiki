@@ -31,6 +31,34 @@ Git, Github, Macbook terminal, ai coding tool (생략)
 
 파이썬 패키지 관리 시스템 uv와 ruff 등 린터, 포맷터는 프로젝트 설정 방법 [개발 환경 설정](Wiki_Setup) 참조
 
+#### 프론트엔드
+* [HTML, CSS, JS, npm project, pnpm](Wiki_FE_BASIC)
+* [React](Wiki_React)
+* [Tailwindcss](Wiki_Tailwindcss)
+* [Vite](Wiki_Vite)
+* [Zustand](Wiki_Zustand)
+* [Tanstack_Query](Wiki_Tanstack_Query)
+
+#### 백엔드
+* [HTTP, DB, API](Wiki_BE_BASIC)
+* [OS, Network, DataStructure, Computer Architecture](Wiki_BE_BASIC_OS)
+* [Nginx](Wiki_BE_Nginx)
+* [Fastapi](Wiki_BE_Fastapi)
+* [Postgresql](Wiki_BE_Postgresql)
+* [Alembic](Wiki_BE_Alembic)
+* [Prometheus, Grafana](Wiki_BE_Monitoring)
+* [부하테스트 Locust](Wiki_BE_Locust)
+
+#### 앱
+* [Android_IOS](Wiki_Android_IOS)
+* [Capacitor](Wiki_MODEL_Deploy_Capacitor)
+
+#### 인프라와 CI/CD
+* [Github Action](Wiki_githubaction)
+
+#### 클라우드 네이티브
+* [가상화, 컨테이너, Docker](Wiki_Docker)
+
 #### 모델 훈련
 
 #### 모델 배포
