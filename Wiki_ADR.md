@@ -23,26 +23,11 @@
 * **긍정적 영향:** (장점, 이득)
 * **부정적 영향:** (기술 부채, 위험 요소)
 ```
+TODO: 프로젝트 간 중요한 기술적 결정사항은 최대한 기록한다. 또는 노션 링크라도 기록
 
-# FE
+# AI RAG
 
-* [FE ADR](Wiki_Model_FE_ADR)
-
-# BE
-
-* [BE ADR](Wiki_Model_BE_ADR)
-
-# APP
-
-* [APP ADR](Wiki_Model_APP_ADR)
-
-# DevSecOps
-
-* [DevSecOps ADR](Wiki_Model_DevSecOps)  
-
-# AI Agent
-
-* [AI ADR](Wiki_Model_AI_TRAINING_ADR)
+* [AI RAG ADR](Wiki_Model_AI_RAG_ADR)
 
 # AI 추론 및 모델 배포
 
