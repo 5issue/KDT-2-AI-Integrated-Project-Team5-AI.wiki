@@ -2,56 +2,57 @@
 
 ## Current goal
 
-로컬 개발 환경 세팅 완료. 프로젝트 본 작업(구현) 시작 대기.
+**컬리 AI 푸드 어시스턴트 — ② AI 챗봇(AgenticRAG) 개발** (내 담당 태스크).
+현재 단계: 리서치 소화 완료 → 딥리서치 수행 중 → 이후 설계·구현은 사용자와 함께 진행.
 
 ## Repository
 
-`../oish-repo` — `https://github.com/openLeeWorld/KDT-2-AI-Integrated-Project-Team5-AI` clone.
-팀 스캐폴딩 완료 상태 (pyproject.toml, uv.lock, pre-commit, CI 워크플로).
+`../oish-repo` — `https://github.com/openLeeWorld/KDT-2-AI-Integrated-Project-Team5-AI`.
+환경 세팅 완료(uv/Python 3.11/pre-commit). `src/`, `tests/` 아직 없음. 챗봇 코드 미착수.
 
 ## Current branch
 
-main (origin/main과 동일, clean)
+main (clean)
 
 ## Working on
 
-(없음 — 환경 세팅 직후)
-
-## Environment
-
-- uv 0.9.10 / Python 3.11.14 (.venv) / `uv sync` 완료 (dev: ruff, pytest, pre-commit 등 19패키지)
-- pre-commit 훅 설치 완료, `pre-commit run --all-files` 전체 통과
-- `.env`는 `.env.example` 복사본 (API 키 값은 비어 있음 — 필요 시 직접 기입)
-- 참고: `src/`, `tests/` 디렉토리는 아직 repo에 없음 (팀이 아직 안 만든 상태)
+- 2026-08-13: inbox 리서치 4건 ingest 완료 → `docs/research/` + SYNTHESIS 노트
+- 2026-08-13: AgenticRAG 챗봇 딥리서치 진행 중 (5개 축: ①Agentic RAG 아키텍처 패턴,
+  ②글로벌 식품 챗봇 엔지니어링 구현 상세, ③식품 안전·규제·가드레일(한국),
+  ④PostgreSQL+pgvector RAG 스택, ⑤평가·비용 통제) → 완료 시 `docs/research/`에 저장 예정
+- 사용자는 Gemini에서도 별도 리서치를 받을 예정 → 도착하면 inbox로 들어올 것
 
 ## Relevant repo files
 
-- `../oish-repo/pyproject.toml` — Python `==3.11.*`, Ruff(E,F,I,N,W / line 88), pytest
-- `../oish-repo/.pre-commit-config.yaml`
-- `../oish-repo/.github/workflows/` — ci / codeql / security
-- `../oish-repo/AGENTS.md`, `CLAUDE.md` — **존재하지만 비어 있음** (팀 규칙 미작성)
+- `../oish-repo/pyproject.toml` — Python 3.11, Ruff, pytest (아직 dependencies 없음)
 
 ## Relevant wiki
 
-- `AGENTS.md` — 개인 작업 지침 정본 (inbox ingest 절차 포함)
-- `docs/INDEX.md` — navigation map
+- `docs/product/kurly-ai-food-assistant-overview.md` — 프로젝트 기술 개요 (담당 범위 정의)
+- `docs/research/SYNTHESIS-ingested-research.md` — 소화된 리서치 종합 (먼저 읽기)
+- `docs/INDEX.md` — 전체 리서치 목록
+
+## 챗봇 설계의 확정된 제약 (기술 개요 기준)
+
+- AgenticRAG: LLM이 도구(레시피 검색/재고 조회/장바구니 담기)를 상황 판단으로 선택
+- 유통기한 알림 = 규칙(날짜 계산), LLM은 문구 다듬기만
+- 안전 안내(폐기법·알레르기) = 검증 문서 RAG grounding, 즉흥 생성 금지
+- 저장소는 PostgreSQL + pgvector 단일, LLM은 상용 API, 비용은 배치+캐싱으로 통제
 
 ## Completed
 
-- 2026-08-13: oish-wiki / oish-repo 분리 구조 구축, 각각 독립 git 초기화
-- 2026-08-13: `inbox/` 투척함 + ingest 규칙 추가 (사용자는 분류 없이 던지고 Agent가 소화)
-- 2026-08-13: placeholder repo를 실제 팀 repo clone으로 교체, 팀 GitHub Wiki
-  `Wiki_Setup` 가이드에 맞춰 환경 세팅 (uv + Python 3.11 + Ruff + pre-commit) 및 검증
+- 2026-08-13: workspace 구축, 팀 repo clone + 환경 세팅, inbox ingest 체계 도입
+- 2026-08-13: 리서치 4건 소화(4사 비교 3건 + 글로벌 챗봇 벤치마크), 충돌 지점 정리
 
 ## Next
 
-1. oish(팀 프로젝트)가 무엇을 만드는지 정의 확보 → `docs/product/`에 개인 이해 기록
-2. 팀이 `src/`, `tests/` 구조를 잡으면 convention 확인
-3. `.env`에 필요한 API 키 기입 (사용자 직접)
+1. 딥리서치 5건 완료 → 종합해 `docs/research/`에 저장, INDEX 등록
+2. Gemini 리서치 도착 시 inbox ingest
+3. **사용자와 함께**: 챗봇 아키텍처 설계 확정 → repo에 구현 시작 (여기부터는 단독 진행 금지,
+   사용자가 "다음 작업은 함께 진행하자"고 명시함)
 
 ## Open questions
 
-- "oish"라는 이름과 팀 repo(KDT-2 Team5 AI)의 관계 — 프로젝트 목표·도메인 정의 필요
-- `.env.example`의 팀원 메모: 이번엔 모노리포 단일 .env가 아니라 **서브폴더별 .env 관리**
-  방향 제안됨 → 구현 시작 시 팀 방침 확인
-- push 권한: gh 계정 subeomsp 로그인됨, SSH 키는 미등록 (https + gh 인증으로 push 가능 예상)
+- 폐기법 안내 근거 문서(내부 가이드)를 누가 준비하는지 (팀 확인 필요 사항)
+- 챗봇 UI 진입점: 빈 입력창 대신 선제 제안형(알림 카드 → 대화)으로 갈지 — 리서치 권고와
+  기술 개요 사이에서 팀 논의 필요
