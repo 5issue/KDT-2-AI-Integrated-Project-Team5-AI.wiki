@@ -19,6 +19,7 @@ oish/
 
 다음을 여기에 둔다.
 
+- 미분류 투척 자료 (`inbox/`)
 - 프로젝트에 대한 개인 이해·문제 정의
 - 리서치 (`docs/research/`)
 - 설계 분석·Architecture 이해 (`docs/architecture/`)
@@ -27,6 +28,10 @@ oish/
 - 개인 Agent 규칙 (이 파일)
 
 ### Team Repository — `../oish-repo`
+
+- Remote: `https://github.com/openLeeWorld/KDT-2-AI-Integrated-Project-Team5-AI`
+- 팀 공식 환경 세팅 가이드: 위 repo의 GitHub Wiki `Wiki_Setup` 페이지
+  (uv + Python 3.11 + Ruff + pre-commit)
 
 다음을 여기에 둔다.
 
@@ -60,12 +65,30 @@ oish/
 
 ```
 1. AGENTS.md                    ← 지금 이 파일
-2. state/CURRENT.md             ← 현재 작업 상태. 여기서 다음 행동이 결정된다
-3. docs/INDEX.md                ← navigation map. 필요한 문서만 고른다
-4. 현재 작업 관련 Wiki 문서
-5. ../oish-repo 의 branch / git status
-6. 관련 코드
+2. inbox/ 확인                  ← 새 자료가 있으면 먼저 ingest (아래 3-1)
+3. state/CURRENT.md             ← 현재 작업 상태. 여기서 다음 행동이 결정된다
+4. docs/INDEX.md                ← navigation map. 필요한 문서만 고른다
+5. 현재 작업 관련 Wiki 문서
+6. ../oish-repo 의 branch / git status
+7. 관련 코드
 ```
+
+### 3-1. Inbox Ingest
+
+사용자는 자료(리서치, 링크, 메모, 문서)를 분류하지 않고 `inbox/`에 던진다.
+**Capture는 frictionless하게, Structure는 Agent가 담당한다.**
+
+inbox에 파일이 있으면:
+
+1. 내용을 읽고 성격을 판단한다 — 리서치 / 기획·제품 이해 / 설계 / 판단 근거.
+2. 새 고립 문서를 만들기 전에 **기존 문서에 합칠 수 있는지 먼저 본다.**
+3. `docs/research/`, `docs/product/`, `docs/architecture/`, `docs/decisions/` 중
+   맞는 위치로 정리해 옮긴다 (폴더가 없으면 그때 만든다).
+4. `docs/INDEX.md`에 한 줄 등록한다.
+5. 처리한 원본은 inbox에서 삭제한다. inbox는 항상 비어 있는 것이 정상 상태다.
+6. 정리 결과가 현재 작업에 영향을 주면 `state/CURRENT.md`에 반영한다.
+
+inbox 자료를 팀 Repo로 직접 옮기지 않는다. (Research → Wiki → 판단 → 필요한 코드만 구현)
 
 ---
 

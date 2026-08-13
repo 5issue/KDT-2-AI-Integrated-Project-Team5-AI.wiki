@@ -6,6 +6,7 @@
 
 | 영역 | 위치 | 상태 |
 |---|---|---|
+| 미분류 투척함 | `inbox/` | 비어 있음 (정상 상태. 들어오면 Agent가 ingest) |
 | 프로젝트 이해·기획 | `docs/product/` | 없음 (필요 시 생성) |
 | 리서치 | `docs/research/` | 없음 (필요 시 생성) |
 | Architecture 이해·설계 분석 | `docs/architecture/` | 없음 (필요 시 생성) |
@@ -15,7 +16,9 @@
 
 ## Repository
 
-- Team Repository: `../oish-repo` (팀 원격 remote는 아직 미연결)
+- Team Repository: `../oish-repo`
+  - Remote: `https://github.com/openLeeWorld/KDT-2-AI-Integrated-Project-Team5-AI`
+  - 팀 공식 환경 가이드: repo GitHub Wiki의 `Wiki_Setup` 페이지
 
 ## Upstream
 
