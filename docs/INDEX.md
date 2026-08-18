@@ -7,29 +7,104 @@
 | 영역 | 위치 | 상태 |
 |---|---|---|
 | 미분류 투척함 | `inbox/` | 비어 있음 (정상 상태. 들어오면 Agent가 ingest) |
-| 프로젝트 이해·기획 | `docs/product/` | 2건 |
-| 리서치 | `docs/research/` | 12건 |
-| Architecture 이해·설계 분석 | `docs/architecture/` | 없음 (필요 시 생성) |
-| 개인 판단 기록 | `docs/decisions/` | 1건 |
+| 프로젝트 이해·기획 | `docs/product/` | 5건 |
+| 리서치 | `docs/research/` | 29건 |
+| Architecture 이해·설계 분석 | `docs/architecture/` | 5건 |
+| 개인 판단 기록 | `docs/decisions/` | 3건 |
 
 폴더는 실제 문서가 생길 때 만든다. 문서를 추가하면 이 INDEX에 한 줄 등록한다.
 
 ## Product (프로젝트 이해)
 
+- [kurly-poc-category-selection-plan.md](product/kurly-poc-category-selection-plan.md) —
+  **PoC 첫 상품군 의사결정안.** 숙성 치즈·요거트·김치 등 6개 후보의 페르소나·선택 문제·공식
+  facts·리뷰 속성·위험을 비교하고, 최대 30개 PDP 센서스와 데이터 Gate로 최종 카테고리를 고르는 절차
+- [kurly-personal-food-curator.md](product/kurly-personal-food-curator.md) —
+  **데이터 Gate 전 잠정 제품 기획.** `나의 식품 기준`으로 컬리의 선별 상품을 개인화해 다시
+  큐레이션하는 고객용 AI. 첫 카테고리·페르소나는 공개 데이터 audit 뒤 재확정
+- [kurly-ai-selection-guide.md](product/kurly-ai-selection-guide.md) —
+  퍼스널 푸드 큐레이터에 통합된 기반 개념. 컬리의 큐레이션·상품 선별 기준을 대화로 전달하는
+  질문 유형, 답변 계약, provenance, MVP·평가 정의
 - [kurly-ai-food-assistant-overview.md](product/kurly-ai-food-assistant-overview.md) —
   컬리 AI 푸드 어시스턴트 기술 개요(팀 공유 초안 사본). **내 담당: ② AI 챗봇(AgenticRAG)**
 - [basket-copilot-proposal-draft.md](product/basket-copilot-proposal-draft.md) —
   '완성 장바구니 AI 코파일럿' 제안 초안 (**리서치 에이전트 생성, 사용자 검토 대기** —
   사용자 작성 아님)
 
+## Architecture
+
+- [kurly-personal-food-curator-design-v3-review-pipeline.md](architecture/kurly-personal-food-curator-design-v3-review-pipeline.md) —
+  **리뷰 속성 파이프라인·서빙 구조 권고안(2026-08-18, 사용자와 확정 예정).** LDA 대신
+  LLM opinion-unit 추출→클러스터→사람 taxonomy→Batch 구조화 추출→Wilson/베이지안 집계;
+  `product_aspect`+`evidence` 이중 저장, facts는 정형 쿼리만, 고정 워크플로 대화, 주차 계획
+
+- [chatbot-data-collection-license-cleaning-plan.md](architecture/chatbot-data-collection-license-cleaning-plan.md) —
+  **노션·팀 공유용 프로젝트 산출물.** 챗봇 데이터 계약, 후보 반입조건, 라이선스 Source Register,
+  카테고리 Gate, 상품·리뷰 정제, 해외 리뷰 번역, gold set, RAG 반입·품질·비용 기준
+
+- [kurly-personal-food-curator-design-v2.md](architecture/kurly-personal-food-curator-design-v2.md) —
+  **데이터 Gate 결과 반영 전 잠정 설계.** 대표 페르소나 → 문제 6개 → 기능 11개와 Hybrid
+  Evidence RAG 구조를 보존하되 요거트·운동 맥락·P1 범위는 재확정 예정
+- [kurly-personal-food-curator-design-v1.md](architecture/kurly-personal-food-curator-design-v1.md) —
+  페르소나와 RAG 역할이 구체화되기 전의 이전 설계 기록. v2에서 정본 해제
+- [kurly-personal-food-curator-design-v0.md](architecture/kurly-personal-food-curator-design-v0.md) —
+  과거 구매 맥락·memory 논의가 전면에 반영됐던 이전 설계 기록. v1에서 정본 해제
+- [kurly-ai-selection-guide-architecture-v1.md](architecture/kurly-ai-selection-guide-architecture-v1.md) —
+  현재 설계에 재사용된 Selection Schema, Evidence Profile, Decision Event, provenance의 이전 구조
+
 ## Decisions (개인 판단 기록)
 
+- [2026-08-14-kurly-ai-service-final-selection.md](decisions/2026-08-14-kurly-ai-service-final-selection.md) —
+  이전 후보 8개의 하드 게이트·점수화 기록. 당시 `입점 상품 근거 검토 코파일럿`을 1순위로
+  두었으나 후속 사용자 피드백에서 해제됐으며, 현재 제품은 퍼스널 푸드 큐레이터
+- [2026-08-13-kurly-ai-chatbot-strategy-landscape.md](decisions/2026-08-13-kurly-ai-chatbot-strategy-landscape.md) —
+  Claude+Gemini 통합 챗봇 전략 후보 6개와 향후 확장 옵션. 당시 기본 방향은 셀렉션 가이드였으나
+  2026-08-14 재기획에서 3순위로 보류됨
 - [2026-08-13-chatbot-problem-evidence-ai-decision.md](decisions/2026-08-13-chatbot-problem-evidence-ai-decision.md) —
   챗봇 방향 **권고안(사용자 결정 대기)**. 딥리서치를 "문제 → 근거 신뢰도 → AI 해결 방식"으로
   재구성 + 코파일럿 초안 검증 소견 + 다음 단계 3건 (deep-02b의 정리본)
 
 ## Research
 
+- [2026-08-18-review-pipeline-A-aspect-extraction.md](research/2026-08-18-review-pipeline-A-aspect-extraction.md) —
+  리서치 에이전트 생성. 리뷰 속성 발견(BERTopic/TopicGPT/TnT-LLM/opinion-unit)·ABSA(파인튜닝 vs
+  LLM few-shot vs 증류)·정규화·필터·집계 기법 비교, 27k 리뷰 LLM 비용표, 6주 파이프라인 권고
+- [2026-08-18-review-pipeline-B-serving-conversational-rec.md](research/2026-08-18-review-pipeline-B-serving-conversational-rec.md) —
+  리서치 에이전트 생성. 리뷰 지식 저장 위치(속성 테이블/근거 RAG/요약/KG), 정형 facts vs
+  Text-to-SQL vs 쿼리 빌더, 후보 제한 하이브리드 검색, 랭킹·대화 구조·그라운딩, PG 스키마 스케치
+- [2026-08-18-review-pipeline-C-korean-nlp-tooling.md](research/2026-08-18-review-pipeline-C-korean-nlp-tooling.md) —
+  리서치 에이전트 생성. kiwipiepy·KcELECTRA·KURE-v1·리랭커·추출 LLM 가격·한국어 데이터셋
+  (AI Hub 식품 미포함, M-ABSA ko food)·국내 산업 사례 비교와 단계별 선택
+
+- [2026-08-18-kurly-greek-yogurt-crawl-handoff.md](research/2026-08-18-kurly-greek-yogurt-crawl-handoff.md) —
+  **그릭요거트 브라우저 수집 실행 인수인계.** 245개 원본 상품·47,484개 리뷰, DuckDB 구조·분석용
+  뷰·검증 수치·산출물 경로와 Claude 후속 작업
+
+- [2026-08-14-food-review-multi-agent-synthesis.md](research/2026-08-14-food-review-multi-agent-synthesis.md) —
+  **식품 리뷰 데이터 최신 정본.** 독립 리서치 3건을 교차검증해 Amazon 2018·일본 NII 신규 후보를
+  재판정하고, `LLM 파생 label은 권리 해결책`이라는 주장을 폐기. 공개 탐색보다 동의 수집·허가
+  확보로 넘어갈 것을 권고
+- 식품 리뷰 Deep Research 원문 3건 —
+  [Result A](research/2026-08-14-food-review-research-result-a.md) ·
+  [Result B](research/2026-08-14-food-review-research-result-b.md) ·
+  [Result C](research/2026-08-14-food-review-research-result-c.md)
+- [2026-08-14-food-review-dataset-deep-research-prompt.md](research/2026-08-14-food-review-dataset-deep-research-prompt.md) —
+  여러 리서치 에이전트에 동일하게 전달할 식품 상품 리뷰 데이터 실사 프롬프트. 신규 후보 발굴,
+  실제 파일 audit, 상품 조인, 원 UGC 권리, 공개·동의수집·제휴 경로와 3개 PoC안을 요구
+- [2026-08-14-food-product-review-data-feasibility.md](research/2026-08-14-food-product-review-data-feasibility.md) —
+  **식품 리뷰 후속 Gate 정본.** 국내·해외 상품 연결 리뷰의 규모·권리·내용을 검토하고, 방글라데시
+  식품 리뷰 7,947건을 조건부 기술 proxy로, K-FIND 동일상품 동의 수집 리뷰 240~300건을 실제 답변
+  근거로 사용하는 이중 트랙을 권고
+- [2026-08-14-data-first-dataset-feasibility.md](research/2026-08-14-data-first-dataset-feasibility.md) —
+  **현재 선행 Gate.** 상품 카테고리보다 데이터 권리·상품–리뷰 조인·밀도를 먼저 검증한다.
+  Amazon Grocery·Sephora·USDA·Open Food Facts·K-FIND·AI Hub 등 후보 비교, 해외 리뷰 번역 gold
+  절차, 카테고리 채택·중단 기준
+
+- [kurly-ai-deep-research-prompts.md](research/kurly-ai-deep-research-prompts.md) —
+  **AI 서비스 재기획용 Deep Research 프롬프트 6종.** 각 블록을 독립적으로 복사해 실행 가능하며,
+  컬리 Company Thesis → 경쟁사 → 데이터 권리 → 문제 맥락 → 후보 생성 → 최종 선택 순으로 구성
+- [gemini-kurly-ai-commerce-strategy.md](research/gemini-kurly-ai-commerce-strategy.md) —
+  Gemini 심층 리서치 원본. 에이전틱 커머스·대화형 쇼핑 사례, 7개 패턴, 컬리 자산 매핑
 - [SYNTHESIS-ingested-research.md](research/SYNTHESIS-ingested-research.md) — **먼저 읽을 것.**
   아래 4건의 교차 요약 + 충돌 지점 + 챗봇 개발 시사점
 - [4sa-ai-comparison-1-regulation-focus.md](research/4sa-ai-comparison-1-regulation-focus.md) —
@@ -40,6 +115,23 @@
   국내 4사 AI 비교 (근거 등급·인과성 검증 엄격)
 - [global-food-chatbot-benchmark.md](research/global-food-chatbot-benchmark.md) —
   글로벌 식품 챗봇 벤치마크(DoorDash·Albertsons·Instacart 등) + 패턴 라이브러리
+
+### AI 서비스 재기획 원문 (2026-08-13, Claude·Gemini)
+
+- [2026-08-13-replanning-01-company-thesis-claude.md](research/2026-08-13-replanning-01-company-thesis-claude.md) —
+  컬리 Company Thesis. Gemini 01 대응본은 제출되지 않음
+- [2026-08-13-replanning-02-competitor-claude.md](research/2026-08-13-replanning-02-competitor-claude.md) —
+  Claude의 쿠팡·네이버·배민 구조 비교 원문
+- [2026-08-13-replanning-02-competitor-gemini.md](research/2026-08-13-replanning-02-competitor-gemini.md) —
+  Gemini의 국내 커머스 AI·서비스 후보 비교 원문
+- [2026-08-13-replanning-03-data-feasibility-claude.md](research/2026-08-13-replanning-03-data-feasibility-claude.md) —
+  Claude의 공개 데이터·라이선스 타당성 조사 원문
+- [2026-08-13-replanning-03-data-feasibility-gemini.md](research/2026-08-13-replanning-03-data-feasibility-gemini.md) —
+  Gemini의 공개 데이터·라이선스 타당성 조사 원문
+- [2026-08-13-replanning-04-problem-context-claude.md](research/2026-08-13-replanning-04-problem-context-claude.md) —
+  Claude의 고객·실무자 문제와 사용 맥락 조사 원문
+- [2026-08-13-replanning-04-problem-context-gemini.md](research/2026-08-13-replanning-04-problem-context-gemini.md) —
+  Gemini의 고객·실무자 문제와 사용 맥락 조사 원문
 
 ### 딥리서치 (2026-08-13, Claude 수행 — 챗봇 설계용)
 
