@@ -33,6 +33,10 @@
 
 ## Architecture
 
+- [review-pipeline-walkthrough-example.md](architecture/review-pipeline-walkthrough-example.md) —
+  v3 설명용 부록. 실제 리뷰 문장으로 ①필터→②발견→③추출→④정규화→⑤집계→온라인 대화 한 턴의
+  입력·처리·출력 예시(JSON·테이블 행·카드)
+
 - [kurly-personal-food-curator-design-v3-review-pipeline.md](architecture/kurly-personal-food-curator-design-v3-review-pipeline.md) —
   **리뷰 속성 파이프라인·서빙 구조 권고안(2026-08-18, 사용자와 확정 예정).** LDA 대신
   LLM opinion-unit 추출→클러스터→사람 taxonomy→Batch 구조화 추출→Wilson/베이지안 집계;

@@ -148,6 +148,7 @@ Amazon "Customers say"·네이버·쿠팡·무신사·올리브영 공통 골격
 - 산업 사례(Rufus·네이버·쿠팡)의 내부 랭킹은 비공개.
 
 ## 9. 연결 문서
+- [입력·처리·출력 예시 부록](review-pipeline-walkthrough-example.md)
 - [리서치 A — 속성 추출·ABSA](../research/2026-08-18-review-pipeline-A-aspect-extraction.md)
 - [리서치 B — 저장·서빙·대화형 추천](../research/2026-08-18-review-pipeline-B-serving-conversational-rec.md)
 - [리서치 C — 한국어 NLP 툴링](../research/2026-08-18-review-pipeline-C-korean-nlp-tooling.md)
