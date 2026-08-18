@@ -11,8 +11,25 @@
 | 리서치 | `docs/research/` | 29건 |
 | Architecture 이해·설계 분석 | `docs/architecture/` | 5건 |
 | 개인 판단 기록 | `docs/decisions/` | 3건 |
+| 리뷰 워크스트림 단계 기록 | `docs/review-workstream/` | 5건 (진행 중) |
 
 폴더는 실제 문서가 생길 때 만든다. 문서를 추가하면 이 INDEX에 한 줄 등록한다.
+
+## Review Workstream (단계별 작업 기록, 실제 리뷰 예시 포함 — private)
+
+- [00-overview.md](review-workstream/00-overview.md) — **먼저 읽을 것.** 목표·용어 정의·
+  7단계 진행표와 현재 위치·파일 위치·명령어·데이터 전제
+- [01-quality-filters.md](review-workstream/01-quality-filters.md) — 1단계 품질 필터. 10가지 표시의
+  정의·건수·실제 리뷰 예시, 배송 얘기만 규칙 오탐 수정 과정, 표본을 나눌 세 기준
+- [02-stratified-sample.md](review-workstream/02-stratified-sample.md) — 2단계 표본 뽑기.
+  **다른 상품과 비교하는 리뷰 처리 방침(5유형·기록 형식·저장·사용 시점)**, 배분 기준과 이유,
+  1차 300·2차 150건 실제 구성표, 읽기 파일 모습
+- [03-opinion-units-round1.md](review-workstream/03-opinion-units-round1.md) — 3단계 읽고 쪼개기.
+  리뷰 170건에서 의견 단위 376개 추출. 실제 리뷰가 어떻게 쪼개졌는지, 강도와 선호가 반대인 사례,
+  다른 상품 후기 3건 발견, 제외 규칙 점검 결과
+- [04-taxonomy-draft.md](review-workstream/04-taxonomy-draft.md) — 4단계 **속성 목록 초안(검토 요청)**.
+  속성 22개·규칙 12개. 설계 v3 가설과의 차이(꾸덕함은 두 축으로 분리, 인공적 단맛 0건, 가향 신규 18.5%),
+  사용자 판단이 필요한 5가지
 
 ## Product (프로젝트 이해)
 
@@ -32,6 +49,14 @@
   사용자 작성 아님)
 
 ## Architecture
+
+- [curator-team-design-v1.md](architecture/curator-team-design-v1.md) —
+  **팀 공유용 ② 챗봇 설계안(2026-08-18).** 컨셉 가이드 기준으로 전체 구조(데이터 준비→저장소→대화)
+  → 6개 구성요소 작동 방식(대화 한 턴 예시) → 데이터 정제(상품 facts·리뷰 속성 5단계·gold) →
+  기술 선택 이유·안전·진행 순서·확인 사항. 리뷰 워크스트림 초안(속성 22개)·품목보고번호 165건 반영
+- [chatbot-poc-execution-plan-v0.1.md](architecture/chatbot-poc-execution-plan-v0.1.md) —
+  ② 챗봇 PoC 실행 계획서 초안(① 추천 PoC 형식). 질문 Q1~Q7·판단 기준, 노트북 7종, 3주 일정,
+  조기 경보, 리스크, 확인 필요. 팀 설계안 확정 후 갱신 예정
 
 - [review-pipeline-walkthrough-example.md](architecture/review-pipeline-walkthrough-example.md) —
   v3 설명용 부록. 실제 리뷰 문장으로 ①필터→②발견→③추출→④정규화→⑤집계→온라인 대화 한 턴의
@@ -70,6 +95,10 @@
 
 ## Research
 
+- [2026-08-18-kurly-mfds-mapping-scope.md](research/2026-08-18-kurly-mfds-mapping-scope.md) —
+  **컬리↔식약처 매핑 데이터 범위 정본.** 245개가 어디서 왜 빠지는지 유형 A~I로 확정하고
+  각 유형의 복구 가능성·담당을 정리. 식별자 3층 구조(listing/dealProduct/품목보고번호),
+  이름+중량 매핑이 안 되는 이유(정확도 44%, 중량 불일치), 리뷰 커버리지 43.8%→86.2% 경로
 - [2026-08-18-review-pipeline-A-aspect-extraction.md](research/2026-08-18-review-pipeline-A-aspect-extraction.md) —
   리서치 에이전트 생성. 리뷰 속성 발견(BERTopic/TopicGPT/TnT-LLM/opinion-unit)·ABSA(파인튜닝 vs
   LLM few-shot vs 증류)·정규화·필터·집계 기법 비교, 27k 리뷰 LLM 비용표, 6주 파이프라인 권고
