@@ -126,6 +126,7 @@
   판정표(G·H는 C 코어, I만 A 우선), 3건 합의 원칙 5개(원인 진단 금지·제약 추출+승인·4계층
   신뢰 모델·역할 분리·재고는 추정 아닌 확인), 한식 anti-pairing 경고, 기존 리서치와 교차검증,
   종합 권고(C+D 코어, A 보조)
+- [2026-08-20-ynthesis-codex.md](research/2026-08-20-ynthesis-codex.md) — **[2026-08-20 오후] 후보 검증 라운드 Codex 독립 비교 종합 및 Claude 종합본 대조. A를 ②의 첫 고객 기능, C를 후단 도구로 조건부 권고하고 두 결론의 차이를 ①/② 책임 경계로 진단.**
 - [2026-08-20-post-purchase-G-reliability-audit.md](research/2026-08-20-post-purchase-G-reliability-audit.md) —
   사용자 반입 외부 딥리서치 원문 G. 신뢰성 실사: 4계층 데이터 모델, Edamam·FoodOn 실사,
   최종 제안 C+D 통합 파이프라인 + Provenance 아키텍처 4단계
