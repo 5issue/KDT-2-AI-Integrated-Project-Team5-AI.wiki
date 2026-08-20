@@ -121,6 +121,10 @@
 
 ## Research
 
+- [2026-08-20-paper-flavorgraph.md](research/2026-08-20-paper-flavorgraph.md) —
+  논문 정리: FlavorGraph(SciRep 2021). 레시피 100만 건 동시등장+향미 화합물 그래프 임베딩으로
+  식재료 페어링 추천. T4 잔여 재료 페어링의 기술 후보, 공개 임베딩으로 PoC 즉시 실험 가능,
+  영어 재료·SKU 매핑이 선결 과제. 원문 PDF는 refs/
 - [2026-08-20-post-purchase-services-dedup.md](research/2026-08-20-post-purchase-services-dedup.md) —
   **리서치 5건(A·B·D·E·F) 통합 중복제거본.** 구매 이후 AI 서비스 37항목을 문제 그룹별로
   병합(탐색·레시피→장바구니·재고/기한·재구매/구독·실패 사례·컬리 현황), 다섯 문서가
