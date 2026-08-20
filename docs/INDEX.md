@@ -11,7 +11,7 @@
 | 리서치 | `docs/research/` | 29건 |
 | Architecture 이해·설계 분석 | `docs/architecture/` | 5건 |
 | 개인 판단 기록 | `docs/decisions/` | 3건 |
-| 리뷰 워크스트림 단계 기록 | `docs/review-workstream/` | 5건 (진행 중) |
+| 리뷰 워크스트림 단계 기록 | `docs/review-workstream/` | 12건 + 참고자료 (1~11 완료) |
 
 폴더는 실제 문서가 생길 때 만든다. 문서를 추가하면 이 INDEX에 한 줄 등록한다.
 
@@ -30,6 +30,32 @@
 - [04-taxonomy-draft.md](review-workstream/04-taxonomy-draft.md) — 4단계 **속성 목록 초안(검토 요청)**.
   속성 22개·규칙 12개. 설계 v3 가설과의 차이(꾸덕함은 두 축으로 분리, 인공적 단맛 0건, 가향 신규 18.5%),
   사용자 판단이 필요한 5가지
+- [05-taxonomy-v02-comparison.md](review-workstream/05-taxonomy-v02-comparison.md) — 5단계
+  **외부 제안(v0.2)과 내 초안 비교(결정 요청)**. 받을 것 3가지(속성·선호 분리 원칙, 결과 층 분리,
+  이름 4건)와 받지 않을 것 3가지(풍미강도·기타 삭제, 강도 3단계 축소), 텁텁함 소속 쟁점, v0.3 통합안
+  - 원문: [refs/Product_Experience_Taxonomy_v0.2-원문.md](review-workstream/refs/Product_Experience_Taxonomy_v0.2-원문.md)
+- [06-taxonomy-v031-applied.md](review-workstream/06-taxonomy-v031-applied.md) — 6단계 **v0.3.1 확정·적용.**
+  이름 변경 4건, 정의가 좁아져 다시 판정한 라벨 13건(표시 문구/감각 분리·직접 경험 판정·다의어 재판정),
+  세부 값 42건, 가설 축 6개, 규칙 17개
+  - 확정 원문: [refs/greek_yogurt_review_taxonomy_v0.3.1-확정본.md](review-workstream/refs/greek_yogurt_review_taxonomy_v0.3.1-확정본.md)
+- [07-round2-validation.md](review-workstream/07-round2-validation.md) — 7단계 **2차 표본 검증(결정 요청).**
+  처음 보는 리뷰 150건에 확정 목록을 적용해 의견 단위 401개. `기타` 비율 2.0%로 목록 충분성 확인,
+  가설 축 6개 중 3개 생존·2개 여전히 1건, 새 속성 후보 3개(담백함·깔끔함·브랜드 신뢰)
+- [08-taxonomy-v10-final.md](review-workstream/08-taxonomy-v10-final.md) — 8단계 **속성 목록 1.0 확정.**
+  담백함(`mildness`) 신규 축으로 23개, 규칙 18개. 최종 목록 전체표, 가설 축 5개, 남은 일 4가지
+  - 확정 원문: [refs/greek_yogurt_review_taxonomy_v0.3.2-확정본.md](review-workstream/refs/greek_yogurt_review_taxonomy_v0.3.2-확정본.md)
+- [09-product-facts-layer1.md](review-workstream/09-product-facts-layer1.md) — 9단계 **상품 사실 뽑기(검수 요청).**
+  리뷰가 아니라 상품 데이터에서 규칙으로 뽑은 상품 사실. 여러 종 중 택1 상품 33건은 대상에서
+  빼고 103건. 맛 유형·당·지방·원료·제형·용량·100단위 가격·알레르기. 사람 확인 10건과 그 이유
+- [10-nutrition-join.md](review-workstream/10-nutrition-join.md) — 10단계 **영양성분 붙이기(검수 요청).**
+  다른 세션의 식약처 조인 결과를 읽어 당류·단백질·지방·열량 부착(81/103건). `무가당` 표기가
+  실제 당류와 어긋나는 문제와 그 대응. 사람 확인 11건
+- [11-human-review-round1.md](review-workstream/11-human-review-round1.md) — 11단계 **사람 검수 반영, 층 1 완성.**
+  확인값을 파서가 아닌 `overrides.yaml` 에 두는 이유, 매핑이 어긋난 건의 3단계 추적,
+  `확인필요` 등급의 규격 차이 걸러내기, 알레르기 값과 근거를 함께 저장하는 이유.
+  검수 11건 → **0건**
+- [taxonomy-v0.3-전체안.md](review-workstream/taxonomy-v0.3-전체안.md) — v0.3 제안 전체안(이력).
+  v0.3.1 확정으로 정본 지위는 위 확정 원문과 저장소의 `taxonomy.yaml` 로 넘어갔다
 
 ## Product (프로젝트 이해)
 
@@ -94,6 +120,19 @@
   재구성 + 코파일럿 초안 검증 소견 + 다음 단계 3건 (deep-02b의 정리본)
 
 ## Research
+
+- [2026-08-20-post-purchase-rag-A-commerce-cases.md](research/2026-08-20-post-purchase-rag-A-commerce-cases.md) —
+  리서치 에이전트 생성. **방향 전환(구매 이후 RAG 어시스턴트) 리서치 A.** Rufus·Instacart·
+  Sparky·Kroger·Tesco·DoorDash·네이버·쿠팡·SSG·Samsung Food의 RAG 지식베이스 구성과
+  환각 대응 패턴, 구매 이후 기능 사례, 실패 사례(Instacart 레시피 환각·Air Canada 판결·Yummly 종료)
+- [2026-08-20-post-purchase-rag-B-kurly-assets.md](research/2026-08-20-post-purchase-rag-B-kurly-assets.md) —
+  리서치 에이전트 생성. **방향 전환 리서치 B.** 컬리 자산 실사(에세이형 PDP·보관법 가이드·
+  상품위원회 70기준·PB·후기·에피큐어), 경쟁사 비교표, 컬리 AI 현주소(원카이루스·사내 RAG),
+  컬리만 가능한 RAG 어시스턴트 후보 5개
+- [2026-08-20-post-purchase-rag-C-data-rag-design.md](research/2026-08-20-post-purchase-rag-C-data-rag-design.md) —
+  리서치 에이전트 생성. **방향 전환 리서치 C.** 식약처 소비기한 참고값 2,037건(식품유형 키로
+  기존 조인과 직결)·보관법/폐기법 공공 문서·레시피 DB(COOKRCP01 1,156건) 라이선스 실사,
+  라우팅+하이브리드 검색·수치 템플릿·거부 설계·RAGAS 평가, PoC 되는 것/안 되는 것 표
 
 - [2026-08-18-kurly-mfds-mapping-scope.md](research/2026-08-18-kurly-mfds-mapping-scope.md) —
   **컬리↔식약처 매핑 데이터 범위 정본.** 245개가 어디서 왜 빠지는지 유형 A~I로 확정하고
