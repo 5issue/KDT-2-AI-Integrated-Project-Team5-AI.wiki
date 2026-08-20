@@ -121,6 +121,20 @@
 
 ## Research
 
+- [2026-08-20-post-purchase-candidates-synthesis.md](research/2026-08-20-post-purchase-candidates-synthesis.md) —
+  **후보 4개(A 페어링·B 활용·C 바스켓 완성·D 맥락 장보기) 검증 리서치 3건(G·H·I) 비교 종합.**
+  판정표(G·H는 C 코어, I만 A 우선), 3건 합의 원칙 5개(원인 진단 금지·제약 추출+승인·4계층
+  신뢰 모델·역할 분리·재고는 추정 아닌 확인), 한식 anti-pairing 경고, 기존 리서치와 교차검증,
+  종합 권고(C+D 코어, A 보조)
+- [2026-08-20-post-purchase-G-reliability-audit.md](research/2026-08-20-post-purchase-G-reliability-audit.md) —
+  사용자 반입 외부 딥리서치 원문 G. 신뢰성 실사: 4계층 데이터 모델, Edamam·FoodOn 실사,
+  최종 제안 C+D 통합 파이프라인 + Provenance 아키텍처 4단계
+- [2026-08-20-post-purchase-H-data-due-diligence.md](research/2026-08-20-post-purchase-H-data-due-diligence.md) —
+  사용자 반입 외부 딥리서치 원문 H. 데이터 실사: COOKRCP01 1,000=호출 제한 발견, 농정원
+  공공누리 3유형 copyleft, Ahn 2011 한식 anti-pairing 원전 인용, 반론 6개 검토, C 코어·A 진입
+- [2026-08-20-post-purchase-I-candidate-comparison.md](research/2026-08-20-post-purchase-I-candidate-comparison.md) —
+  사용자 반입 외부 딥리서치 원문 I. 후보 비교 평가표(8기준), A 페어링 적극 추천, 서비스
+  레퍼런스(Walmart 대체 추천 95% 수용률 등), 데이터 소스 전수 표
 - [2026-08-20-paper-flavorgraph.md](research/2026-08-20-paper-flavorgraph.md) —
   논문 정리: FlavorGraph(SciRep 2021). 레시피 100만 건 동시등장+향미 화합물 그래프 임베딩으로
   식재료 페어링 추천. T4 잔여 재료 페어링의 기술 후보, 공개 임베딩으로 PoC 즉시 실험 가능,
