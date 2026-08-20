@@ -121,6 +121,19 @@
 
 ## Research
 
+- [2026-08-20-post-purchase-services-dedup.md](research/2026-08-20-post-purchase-services-dedup.md) —
+  **리서치 5건(A·B·D·E·F) 통합 중복제거본.** 구매 이후 AI 서비스 37항목을 문제 그룹별로
+  병합(탐색·레시피→장바구니·재고/기한·재구매/구독·실패 사례·컬리 현황), 다섯 문서가
+  수렴하는 결론 5가지
+- [2026-08-20-post-purchase-D-agentic-rag-business-feasibility.md](research/2026-08-20-post-purchase-D-agentic-rag-business-feasibility.md) —
+  사용자 반입 외부 딥리서치 원문 D. Post-purchase 고객 여정 T0~T7별 Rule/RAG/Agentic 구분,
+  글로벌 15개 사례, 최종 제안: 잔여 식재료 구출 셰프 + 동적 신선구독 매니저
+- [2026-08-20-post-purchase-E-rag-vs-rule-boundaries.md](research/2026-08-20-post-purchase-E-rag-vs-rule-boundaries.md) —
+  사용자 반입 외부 딥리서치 원문 E. "RAG가 진짜 필요한 곳 vs Rule/구독이 우월한 곳" 구분,
+  Chewy·Hungryroot 등 정량 근거, 3단계 실행안(소비 우선순위 코치→자투리 closed-loop→구독 컴패니언)
+- [2026-08-20-post-purchase-F-rag-patterns-service-candidates.md](research/2026-08-20-post-purchase-F-rag-patterns-service-candidates.md) —
+  사용자 반입 외부 딥리서치 원문 F. 8개 RAG 패턴 라이브러리, 12개 사례 심층, 서비스 후보 5개
+  (잔여재료 마법사·식단 플래너·스마트 재구매·레시피 어시스턴트·구독 조정)
 - [2026-08-20-post-purchase-rag-A-commerce-cases.md](research/2026-08-20-post-purchase-rag-A-commerce-cases.md) —
   리서치 에이전트 생성. **방향 전환(구매 이후 RAG 어시스턴트) 리서치 A.** Rufus·Instacart·
   Sparky·Kroger·Tesco·DoorDash·네이버·쿠팡·SSG·Samsung Food의 RAG 지식베이스 구성과
