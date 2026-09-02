@@ -1,0 +1,37 @@
+{
+  "source_dataset": "K-FIND",
+  "source_dataset_version": "kfind_raw_food_observation_v1",
+  "observation_count": 3704,
+  "representative_branch_count": 716,
+  "middle_relation_count": 997,
+  "distinct_middle_name_count": 933,
+  "duplicate_middle_name_group_count": 38,
+  "representative_code_collision_count": 4,
+  "source_food_code_duplicate_count": 2,
+  "representative_collision_row_count": 27,
+  "source_food_code_duplicate_row_count": 5,
+  "rule_version": "food_concept_redesign_v1",
+  "poc_review_limit": 200,
+  "selected_middle_relation_count": 200,
+  "rule_approved_middle_relation_count": 22,
+  "proposed_middle_relation_count": 110,
+  "hold_middle_relation_count": 865,
+  "old_seed_concept_count": 1443,
+  "curated_concept_count": 723,
+  "representative_concept_count": 708,
+  "promoted_middle_concept_count": 15,
+  "observation_link_count": 3704,
+  "observation_selector_status_counts": {
+    "HOLD_MIDDLE_UNREVIEWED": 2682,
+    "HOLD_SOURCE_ANOMALY": 32,
+    "LINKED_APPROVED_FACET": 9,
+    "LINKED_PROMOTED_MIDDLE": 60,
+    "LINKED_REPRESENTATIVE": 921
+  },
+  "hold_record_count": 983,
+  "raw_integrity_check": {
+    "row_count": 3704,
+    "column_count": 60,
+    "source_row_number_sum": 6861660
+  }
+}

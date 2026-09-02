@@ -1,0 +1,22 @@
+{
+  "rule_version": "food_master_scope_v2",
+  "input_variant_count": 1562,
+  "scope_class_counts": {
+    "agricultural_processed_or_prepared": 29,
+    "agricultural_raw": 286,
+    "livestock_egg_raw": 277,
+    "livestock_processed_or_prepared": 1,
+    "multi_raw_mix": 26,
+    "non_food_or_unknown": 16,
+    "processed_or_composite": 837,
+    "seafood_processed_or_prepared": 1,
+    "seafood_seaweed_raw": 61,
+    "single_animal_food": 28
+  },
+  "scope_decision_counts": {
+    "DEFER": 837,
+    "OUT_OF_SCOPE": 16,
+    "REVIEW": 63,
+    "TARGET": 646
+  }
+}

@@ -1,0 +1,61 @@
+food_group_code,food_group_name,attribute_key,applicability,policy_status,policy_basis
+01,곡류,milling_form,OPTIONAL,APPROVED,백미·현미·칠분도미·배아미 도정형태 selector
+01,곡류,rice_color,OPTIONAL,APPROVED,흑미 등 쌀 색상유형 selector
+01,곡류,germination,OPTIONAL,APPROVED,발아현미 등 발아 처리 selector
+01,곡류,wash_state,OPTIONAL,APPROVED,무세미·씻어나온 쌀의 세척상태 상품 속성
+01,곡류,variety,OPTIONAL,APPROVED,곡류 품종 facet
+01,곡류,origin,OPTIONAL,APPROVED,원산지 facet
+02,감자 및 전분류,form,OPTIONAL,APPROVED,전분·당면·서류 형태 selector
+02,감자 및 전분류,variety,OPTIONAL,APPROVED,서류 품종 facet
+02,감자 및 전분류,origin,OPTIONAL,APPROVED,원산지 facet
+02,감자 및 전분류,peel_state,OPTIONAL,APPROVED,깐감자 등 박피 상태
+02,감자 및 전분류,trim_state,OPTIONAL,APPROVED,손질 감자 등 다듬기 상태
+04,두류,variety,OPTIONAL,APPROVED,두류 품종 facet
+04,두류,origin,OPTIONAL,APPROVED,원산지 facet
+05,견과 및 종실류,variety,OPTIONAL,APPROVED,품종 facet
+05,견과 및 종실류,origin,OPTIONAL,APPROVED,원산지 facet
+06,채소류,size,OPTIONAL,APPROVED,미니·대과 등 크기 selector
+06,채소류,variety,OPTIONAL,APPROVED,채소 품종 facet
+06,채소류,origin,OPTIONAL,APPROVED,원산지 facet
+06,채소류,production_method,OPTIONAL,APPROVED,노지·하우스 등 생산방식 facet
+06,채소류,market_variant,OPTIONAL,APPROVED,완숙·방울 등 판매 변형 facet
+06,채소류,growth_stage,OPTIONAL,APPROVED,베이비 등 생육 단계 facet
+06,채소류,form,OPTIONAL,APPROVED,손질·건조 등 형태 selector
+06,채소류,cut_style,OPTIONAL,APPROVED,저민·절단·채썬 등 상품 절단 형태
+06,채소류,peel_state,OPTIONAL,APPROVED,깐마늘·깐양파 등 박피 상태
+06,채소류,trim_state,OPTIONAL,APPROVED,손질·뿌리손질 등 다듬기 상태
+07,버섯류,variety,OPTIONAL,APPROVED,버섯 품종 facet
+07,버섯류,origin,OPTIONAL,APPROVED,원산지 facet
+07,버섯류,trim_state,OPTIONAL,APPROVED,뿌리손질 버섯 등 다듬기 상태
+08,과일류,size,OPTIONAL,APPROVED,대과·소과 등 크기 selector
+08,과일류,variety,OPTIONAL,APPROVED,과일 품종 facet
+08,과일류,origin,OPTIONAL,APPROVED,원산지 facet
+09,육류,part,OPTIONAL,APPROVED,K-FIND small category 부위 selector
+09,육류,form,OPTIONAL,APPROVED,다짐 등 형태 selector
+09,육류,state,OPTIONAL,APPROVED,생것·가열 상태 selector
+09,육류,origin,OPTIONAL,APPROVED,국내산·수입산 facet
+09,육류,cattle_type,OPTIONAL,APPROVED,한우·육우 facet
+09,육류,grade,OPTIONAL,APPROVED,축산 등급 facet
+09,육류,breed,OPTIONAL,APPROVED,축산 품종 facet
+09,육류,production_method,OPTIONAL,APPROVED,동물복지·무항생제 등 생산방식 facet
+09,육류,cut_style,OPTIONAL,APPROVED,절단·다짐 등 상품 손질 속성
+09,육류,use,OPTIONAL,APPROVED,국거리·구이용 등 상품 용도
+10,난류,egg_type,OPTIONAL,APPROVED,유정 등 난류 유형 facet
+10,난류,egg_size,OPTIONAL,APPROVED,특·대·초 등 크기 facet
+10,난류,shell_color,OPTIONAL,APPROVED,난각색 facet
+10,난류,origin,OPTIONAL,APPROVED,원산지 facet
+10,난류,production_method,OPTIONAL,APPROVED,자연방사·평사 등 생산방식 facet
+11,어패류 및 기타 수산물,size,OPTIONAL,APPROVED,길이·중량 범위 selector
+11,어패류 및 기타 수산물,origin,OPTIONAL,APPROVED,원산지·어획지 facet
+11,어패류 및 기타 수산물,form,OPTIONAL,APPROVED,손질·절단 형태 selector
+11,어패류 및 기타 수산물,state,OPTIONAL,APPROVED,생것·건조·가열 상태 selector
+12,해조류,origin,OPTIONAL,APPROVED,원산지 facet
+12,해조류,form,OPTIONAL,APPROVED,건조·절단 형태 selector
+12,해조류,state,OPTIONAL,APPROVED,가공·조리 상태 selector
+13,우유류,origin,OPTIONAL,APPROVED,원산지 facet
+13,우유류,form,OPTIONAL,APPROVED,지방 조정 등 형태 selector
+13,우유류,state,OPTIONAL,APPROVED,관측 상태 selector
+18,조미료류,style,OPTIONAL,APPROVED,재래 등 제조 style facet
+18,조미료류,origin,OPTIONAL,APPROVED,원산지 facet
+18,조미료류,form,OPTIONAL,APPROVED,분말·액상 등 형태 selector
+18,조미료류,state,OPTIONAL,APPROVED,관측 상태 selector

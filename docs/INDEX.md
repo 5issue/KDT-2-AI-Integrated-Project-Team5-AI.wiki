@@ -6,10 +6,10 @@
 
 | 영역 | 위치 | 상태 |
 |---|---|---|
-| 미분류 투척함 | `inbox/` | 비어 있음 (정상 상태. 들어오면 Agent가 ingest) |
-| 프로젝트 이해·기획 | `docs/product/` | 5건 |
-| 리서치 | `docs/research/` | 29건 |
-| Architecture 이해·설계 분석 | `docs/architecture/` | 5건 |
+| 미분류 투척함 | `inbox/` | 원천 데이터 파일 보관 중 |
+| 프로젝트 이해·기획 | `docs/product/` | 6건 |
+| 리서치 | `docs/research/` | 54건 |
+| Architecture 이해·설계 분석 | `docs/architecture/` | 16건 |
 | 개인 판단 기록 | `docs/decisions/` | 3건 |
 | 리뷰 워크스트림 단계 기록 | `docs/review-workstream/` | 12건 + 참고자료 (1~11 완료) |
 
@@ -59,6 +59,11 @@
 
 ## Product (프로젝트 이해)
 
+- [kurly-post-purchase-food-care-assistant.md](product/kurly-post-purchase-food-care-assistant.md) —
+  **현재 구매 후 챗봇 기획 초안.** 신선식품을 제때 소비하지 못해 폐기하는 문제를 보관 브리핑→소비
+  우선순위→활용→폐기 안전망으로 푸는 Food Care Assistant. 원재료·영양은 독립 비교가 아닌 구매 후
+  판단의 보조 맥락으로 배치하며, 설계안 작성 전 제품 범위·안전 경계·검증 가설을 고정
+
 - [kurly-poc-category-selection-plan.md](product/kurly-poc-category-selection-plan.md) —
   **PoC 첫 상품군 의사결정안.** 숙성 치즈·요거트·김치 등 6개 후보의 페르소나·선택 문제·공식
   facts·리뷰 속성·위험을 비교하고, 최대 30개 PDP 센서스와 데이터 Gate로 최종 카테고리를 고르는 절차
@@ -75,6 +80,63 @@
   사용자 작성 아님)
 
 ## Architecture
+
+- [food-attribute-normalized-schema-v1.md](architecture/food-attribute-normalized-schema-v1.md) — **Food
+  Attribute 정본 스키마.** 카테고리별 전용 컬럼 대신 공통 typed Attribute, 식품군 적용 정책,
+  Product–Food 연결 귀속, K-FIND Observation selector와의 관계를 실제 소고기·돼지고기·닭고기·쌀
+  레코드로 설명
+
+- [food-terms-glossary.md](architecture/food-terms-glossary.md) — **Food 데이터 유비쿼터스 용어 사전.**
+  Food Master·Food Concept·Product Variant·K-FIND 계층·Attribute·매핑 상태·R1~R6와 실제 사례를
+  쉬운 말로 설명하는 공통 용어 계약
+
+- [food-master-policy.md](architecture/food-master-policy.md) — **Food Concept 식별·범위 기준 문서 v7.**
+  원물 중심의 현재 매핑 대상·보류·Product 전용 범위와 K-FIND 대표식품 앵커, 중분류 승격·facet·
+  HOLD, Observation selector를 정의
+
+- [food-concept-resolution-policy.md](architecture/food-concept-resolution-policy.md) — **Food Concept
+  생성·상품 매핑 통합 정책과 적용 근거.** K-FIND R1~R6 해석, curated Concept 생성, Product Variant
+  후보 규칙, Attribute·복수 원물·축산 처리와 사람 검수 계약을 하나의 end-to-end 정본으로 정의
+
+- [recipe-food-concept-normalization-policy-draft.md](architecture/recipe-food-concept-normalization-policy-draft.md) —
+  **레시피 재료 → Food Concept 정규화 정책 초안.** COOKRCP01 전수 재료 표현을 감사해 부위·상태·
+  가공 형태·집합 재료·K-FIND branch·중간 조리물의 결정 항목과 매핑 전 정제 규칙을 정리
+
+- [recipe-food-concept-normalization-decision-brief.md](architecture/recipe-food-concept-normalization-decision-brief.md) —
+  **레시피 정규화 결정 브리프.** 각 관측 묶음의 예시·정규화 결과·비병합 대상과 사용자 판단 항목을 한눈에 비교
+
+- [kfind-food-concept-redesign-task-instruction.md](architecture/kfind-food-concept-redesign-task-instruction.md) —
+  대표식품 앵커, 중분류 역할 판정, Observation 분리, 회귀 사례와 완료 조건을 정의한 원 작업지시서
+
+- [kfind-intermediate-data-dictionary-v1.md](architecture/kfind-intermediate-data-dictionary-v1.md) —
+  K-FIND 개별 관측과 대표식품 Master Projection의 각 컬럼 의미·필요성·원본 보존 및 충돌 처리 기준
+
+- [kurly-food-care-data-rag-design-v1.md](architecture/kurly-food-care-data-rag-design-v1.md) —
+  **현재 전체 시스템 설계안.** 고객 질문·장바구니·선택 레시피가 챗봇의 질문 분류를 거쳐
+  정형 조회·규칙 계산·RAG 검색 도구와 근거 기반 답변으로 연결되는 런타임 책임·안전 경계·
+  구현 순서를 정의
+
+- [food-data-rag-service-final-design.md](architecture/food-data-rag-service-final-design.md) —
+  **현재 전체 설계안.** Product·Food·Ingredient·상품 파생 프로필의 책임을 분리하고, Structured DB와
+  RAG Corpus의 역할·Source/Crosswalk·질문 라우팅을 정의. Food 절은 대표식품 앵커·승격·facet·
+  Observation·상품 매핑 상태를 실제 PoC 레코드로 반영
+
+- [ingredient-tag-governance.md](architecture/ingredient-tag-governance.md) —
+  **Food·Ingredient·Tag MVP 스키마 v2.** Master 레코드의 배열/JSON, 상품 연결, 상품 파생 프로필을
+  구분해 성분 사실과 상품 수준 판정이 섞이지 않도록 정의
+
+- [food-data-rag-implementation-design-v1.md](architecture/food-data-rag-implementation-design-v1.md) —
+  식품 데이터 통합·RAG 구현 설계안 v1. 원본→정규화→서빙 흐름, 데이터별 정제·매핑 방법과
+  기능별 대표 레코드 예시를 정리
+
+- [kurly-basket-context-extension-assessment.md](architecture/kurly-basket-context-extension-assessment.md) —
+  **장바구니 맥락·누락 상품 추천 확장 검토안.** 장바구니 완성 추천 구조에서 엔터티 정규화와
+  Basket Context만 현재 Food Care에 우선 적용하고, 목적 체크리스트·추천·자동 추가는 별도
+  확장으로 보류할지 판단
+
+- [kurly-food-care-feature-data-engineering-plan-v1.md](architecture/kurly-food-care-feature-data-engineering-plan-v1.md) —
+  **현재 데이터 엔지니어링 설계안.** 장바구니 보완·원재료·영양·보관·폐기·활용 데이터의
+  수집→원본 보존→정규화→상품·식품 개념 연결→파생 피처·검색 인덱스→품질 Gate를 상세 정의
 
 - [curator-team-design-v1.md](architecture/curator-team-design-v1.md) —
   **팀 공유용 ② 챗봇 설계안(2026-08-18).** 컨셉 가이드 기준으로 전체 구조(데이터 준비→저장소→대화)
@@ -121,6 +183,91 @@
 
 ## Research
 
+- [2026-08-27-kfind-food-group-anchor-level-decision.md](research/2026-08-27-kfind-food-group-anchor-level-decision.md) —
+  **K-FIND 식품군별 고정 계층 가설(대체됨).** 17개 식품대분류를 일괄 계층화한 과거 분석과
+  원천 3,704행 검증 기록. 현재 정본은 R1~R6 default+edge 정책 문서
+
+- [2026-08-26-food-concept-seed-comparison-v1.md](research/2026-08-26-food-concept-seed-comparison-v1.md) —
+  **K-FIND Food Concept 재설계 결과.** 원천 3,704건 프로파일, v1 seed 1,443개와 curated 723개 비교,
+  중분류 승인·facet·HOLD 현황, Variant v1→v2 변화, 핵심 회귀 10건과 150건 사람 검수 계획
+
+- [2026-08-27-food-master-target-mapping-v3.md](research/2026-08-27-food-master-target-mapping-v3.md) —
+  **원물 중심 Food Master 대상 선별·매핑 결과.** 초기 690건 기준 결과와 후속 v7 재분류 이력을
+  보존하며, 현재 기준선은 TARGET 646건·Attribute 476행·사람 확정 골드 646건이다.
+
+- [2026-08-27-variant-food-master-goldset-v3-150.md](research/2026-08-27-variant-food-master-goldset-v3-150.md) —
+  **TARGET Variant 150건 사람 확정 Markdown 골드셋.** 상품명·기계 후보와 사용자가 승인한
+  Food Concept·source path·facet 정답을 표시하며, 150건 모두 `CONFIRMED`
+
+- [2026-08-31-variant-food-master-review-remaining-496.md](research/2026-08-31-variant-food-master-review-remaining-496.md) —
+  **잔여 TARGET Variant 496건 승인 기록.** 기존 150건 외 상품의 v7 후보를 사용자가 일괄 승인한
+  source path·Attribute 정답 기록
+
+- [2026-08-31-variant-food-master-goldset-v3-646.md](research/2026-08-31-variant-food-master-goldset-v3-646.md) —
+  **TARGET 전체 646건 사람 확정 골드셋.** 이후 매퍼 변경의 Concept·source path·Attribute 회귀 기준
+
+- [2026-08-31-cookrcp01-food-master-pilot-100.md](research/2026-08-31-cookrcp01-food-master-pilot-100.md) —
+  **COOKRCP01 레시피 100건 × Food Master 연결 검수표.** 재료 1,071행의 결정적 파싱 결과와
+  Concept 후보, 동일 이름·복수 branch, 레시피 alias 적용 검토, 미연결 사유를 함께 표시한
+  사람 검수 전 파일럿. 파서 정답셋은 아래 v1 50건을 우선한다.
+
+- [2026-08-31-cookrcp01-recipe-parser-goldset-v1-50.md](research/2026-08-31-cookrcp01-recipe-parser-goldset-v1-50.md) —
+  **COOKRCP01 재료 파싱 전용 50건 골드셋.** Food Master 없이 원문 구조·수량·section·대안·보류
+  구간만 검수하며, 이후 Food Concept 연결의 선행 품질 Gate로 사용한다.
+
+- [2026-08-31-cookrcp01-normalization-progress.md](research/2026-08-31-cookrcp01-normalization-progress.md) —
+  **레시피 재료 정규화 진행 기록.** 단계별 판단 기준·수행 작업·결과 수치와 다음 관측 묶음 순서를 짧게 기록한다.
+
+- [2026-08-26-kfind-projection-review-audit.md](research/2026-08-26-kfind-projection-review-audit.md) —
+  **K-FIND Projection 구조 감사.** 동일 대표식품명 복수 코드 16개, 동일 코드 복수 명칭 4개,
+  세부 관측 혼재, 식품명 포함 관계 152쌍, 한 글자 식품명 18개, 원본 식품코드 중복 2개를 실제
+  원천 데이터 기준으로 분리해, 자동 매핑 전에 필요한 규칙·검수 우선순위를 정리
+
+- [2026-08-26-kfind-middle-category-collision-audit.md](research/2026-08-26-kfind-middle-category-collision-audit.md) —
+  **K-FIND 중분류명 충돌 감사.** 중분류 997개에서 동일 표시명 38개 그룹과 중분류·대표식품
+  fallback 이름 충돌 7개를 확인하고, `재래`·`고구마`·원물/조리품·조건형 중분류를 구분하기 위한
+  부모·대분류·형태·상태 검증 규칙을 정리
+
+- [2026-08-26-food-master-design-review-brief.md](research/2026-08-26-food-master-design-review-brief.md) —
+  **Food Master 설계 재검토용 독립 브리프.** 상품 원재료 파일과 K-FIND 원천의 역할, 중분류·
+  fallback 충돌, 현재 Route·후보 결과를 정리하고 더 높은 모델에 다시 물어볼 설계 질문과 제약을
+  한 문서에 모음
+
+- [Food Master 검토용 CSV 묶음](../data/food-master/csv/README.md) — 브리프에 언급된 원천 관측·
+  Concept seed·Variant 후보 Parquet의 UTF-8 CSV 사본. 원본 Parquet는 정본으로 유지
+
+- [2026-08-26-product-to-kfind-projection-mapping-test.md](research/2026-08-26-product-to-kfind-projection-mapping-test.md) —
+  **상품→K-FIND Projection 기초 매핑 실패 모드 테스트.** 컬리 원문 262건을 기존 수작업 매핑 없이
+  대표식품명 문자열로만 후보화해, 동일 대표명·복수 Master(21건), 부분 문자열 거짓 후보,
+  대파/파 명칭 공백, 상품고시 추출 부족, 옵션 상품 문제를 실제 사례로 확인. 단일 후보 154건도
+  `confirmed`가 아닌 lexical 후보임을 명시
+- [2026-08-26-product-kfind-goldset-100.md](research/2026-08-26-product-kfind-goldset-100.md) ·
+  [2026-08-26-product-kfind-goldset-200.md](research/2026-08-26-product-kfind-goldset-200.md) —
+  매핑 테스트 결과에서 뽑은 사람 검수용 골드셋 초안. 100건은 애매·미매핑·단일 후보를 층화했고,
+  200건은 애매·미매핑 전체와 단일 후보 일부를 포함한다. 상품명·기계 후보·정답 입력 칸의 3열만
+  두고, 정답은 사람이 K-FIND `master_key` 또는 연결 보류 사유로 채운다.
+
+- [2026-08-26-variant-food-master-goldset-100.md](research/2026-08-26-variant-food-master-goldset-100.md) —
+  **현재 Food Master 기준 골드셋.** 실제 Variant 1,562건에서 Route·후보 상태를 층화해 뽑은
+  100건. 정답은 `food_concept_id` 또는 Product 전용·보류 상태로 입력한다.
+
+- [2026-08-26-product-kfind-goldset-rule-candidates.md](research/2026-08-26-product-kfind-goldset-rule-candidates.md) —
+  상품 Route와 K-FIND 대분류·상태·원천 코드 충돌 규칙을 적용해 만든 262건 검수용 후보표.
+  후보는 자동 확정하지 않으며, 상품명·후보·골드셋 정답의 3열을 사람이 직접 채운다.
+
+- [2026-08-25-ecommerce-ai-research-ingest-synthesis.md](research/2026-08-25-ecommerce-ai-research-ingest-synthesis.md) —
+  **2026-08-25 inbox 이커머스 AI 리서치 3건의 독립 종합 분석.** 탐색·개인화·상품 이해·대화·
+  장바구니·구매 이후 서비스 지도를 사례·필요 데이터·운영상 한계 기준으로 비교. 원문 세 건의
+  중복·근거 등급·검증 대기 주장도 기록.
+  원문: [Compass](research/2026-08-25-ecommerce-ai-landscape-compass.md) ·
+  [Deep report](research/2026-08-25-ecommerce-ai-landscape-deep-report.md) ·
+  [Global research](research/2026-08-25-global-ecommerce-ai-deep-research.txt)
+- [2026-08-25-kurly-official-food-source-matching-pilot.md](research/2026-08-25-kurly-official-food-source-matching-pilot.md) —
+  **Food Master 생성 전 공식 원천 매칭 파일럿.** 기존 수작업 Food Concept을 배제하고 컬리 원본
+  262개를 상품고시정보로 분리한 뒤, 원물 후보 147개를 표준품목코드와 K-FIND 원재료성 데이터에
+  직접 대조했다. 양쪽 단일 후보 명칭 일치 68개, 모호성·원천 공백 사례와 다음 검수 순서를 기록.
+  전체 상품별 미검수 후보는 [CSV](research/2026-08-25-kurly-official-food-source-matching-pilot.csv).
+- [2026-08-21-food-additive-function-coverage-audit.md](research/2026-08-21-food-additive-function-coverage-audit.md) — **식약처 원재료 B 코드 3,766건과 최신 식품첨가물공전 `주용도` 실사.** 공식 매핑 519건(13.78%), 향료군 구조적 미매핑, 32개 용도 분포, Codex GSFA 연결 키 부족과 권장 데이터 모델
 - [2026-08-20-post-purchase-candidates-synthesis.md](research/2026-08-20-post-purchase-candidates-synthesis.md) —
   **후보 4개(A 페어링·B 활용·C 바스켓 완성·D 맥락 장보기) 검증 리서치 3건(G·H·I) 비교 종합.**
   판정표(G·H는 C 코어, I만 A 우선), 3건 합의 원칙 5개(원인 진단 금지·제약 추출+승인·4계층
@@ -256,8 +403,8 @@
 
 ## Repository
 
-- Team Repository: `../oish-repo`
-  - Remote: `https://github.com/openLeeWorld/KDT-2-AI-Integrated-Project-Team5-AI`
+- Team Repository: `../KDT-2-AI-Integrated-Project-Team5-AI`
+  - Remote: `https://github.com/5issue/KDT-2-AI-Integrated-Project-Team5-AI`
   - 팀 공식 환경 가이드: repo GitHub Wiki의 `Wiki_Setup` 페이지
 
 ## Upstream

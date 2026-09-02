@@ -1,0 +1,15 @@
+{
+  "input_source": "KDT-2-AI-Integrated-Project-Team5-AI/crawler/output/food-concepts/variants/batch-*.jsonl",
+  "food_master_source": "data/food-master/food_concept_seed_v1.parquet",
+  "input_product_page_count": 1013,
+  "input_variant_count": 1562,
+  "mapping_status_counts": {
+    "ambiguous": 10,
+    "candidate": 508,
+    "excluded_or_unknown": 18,
+    "product_only": 122,
+    "unmapped": 904
+  },
+  "candidate_row_count": 528,
+  "confirmed_mapping_count": 0
+}

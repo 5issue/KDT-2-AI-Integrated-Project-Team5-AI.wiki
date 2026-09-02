@@ -10,9 +10,9 @@
 이 프로젝트는 두 개의 sibling 디렉토리를 사용한다.
 
 ```
-oish/
+oish_new/
 ├── oish-wiki/    ← 이 디렉토리. PRIVATE. Context Source
-└── oish-repo/    ← 팀 Git Repository. Implementation Target
+└── KDT-2-AI-Integrated-Project-Team5-AI/    ← 팀 Git Repository. Implementation Target
 ```
 
 ### Private Project Wiki — `.` (이 디렉토리)
@@ -27,9 +27,9 @@ oish/
 - 현재 작업 상태 (`state/CURRENT.md`)
 - 개인 Agent 규칙 (이 파일)
 
-### Team Repository — `../oish-repo`
+### Team Repository — `../KDT-2-AI-Integrated-Project-Team5-AI`
 
-- Remote: `https://github.com/openLeeWorld/KDT-2-AI-Integrated-Project-Team5-AI`
+- Remote: `https://github.com/5issue/KDT-2-AI-Integrated-Project-Team5-AI`
 - 팀 공식 환경 세팅 가이드: 위 repo의 GitHub Wiki `Wiki_Setup` 페이지
   (uv + Python 3.11 + Ruff + pre-commit)
 
@@ -69,7 +69,7 @@ oish/
 3. state/CURRENT.md             ← 현재 작업 상태. 여기서 다음 행동이 결정된다
 4. docs/INDEX.md                ← navigation map. 필요한 문서만 고른다
 5. 현재 작업 관련 Wiki 문서
-6. ../oish-repo 의 branch / git status
+6. ../KDT-2-AI-Integrated-Project-Team5-AI 의 branch / git status
 7. 관련 코드
 ```
 
@@ -98,7 +98,7 @@ inbox 자료를 팀 Repo로 직접 옮기지 않는다. (Research → Wiki → �
 
 1. `state/CURRENT.md`를 읽는다.
 2. 관련 Wiki 문서를 읽는다.
-3. `../oish-repo`의 현재 branch, git status, uncommitted changes를 확인한다.
+3. `../KDT-2-AI-Integrated-Project-Team5-AI`의 현재 branch, git status, uncommitted changes를 확인한다.
 4. Repo 내부의 기존 convention(팀 문서, lint, 테스트 방식)을 확인한다.
 
 ### After meaningful work
@@ -111,13 +111,13 @@ inbox 자료를 팀 Repo로 직접 옮기지 않는다. (Research → Wiki → �
 
 ## 5. Git 규칙
 
-- Git 작업(commit/push/PR)은 **반드시 `../oish-repo`에서만** 수행한다.
+- Git 작업(commit/push/PR)은 **반드시 `../KDT-2-AI-Integrated-Project-Team5-AI`에서만** 수행한다.
 - 이 Wiki는 별도의 개인 Git으로 관리한다. 두 Repository의 Git context를 혼동하지 않는다.
 - 팀 Repo의 commit에 Wiki 변경사항을 절대 섞지 않는다.
 - Repo 수정 전에 현재 branch / status / uncommitted changes / 기존 repository instruction을
   확인한다. 다른 팀원의 작업으로 보이는 변경을 임의로 삭제하거나 덮어쓰지 않는다.
 - 개인 로컬 설정이 필요하면 팀 `.gitignore`를 수정하지 말고
-  `../oish-repo/.git/info/exclude`를 사용한다.
+  `../KDT-2-AI-Integrated-Project-Team5-AI/.git/info/exclude`를 사용한다.
 
 ---
 
@@ -146,7 +146,7 @@ Agent 간 전환(Codex ↔ Claude)은 대화가 아니라 이 filesystem으로 �
 3. Wiki 내용만 믿고 실제 Repo 상태를 확인하지 않은 채 코드 수정하기
 4. 개인 설정 때문에 팀 `.gitignore`나 프로젝트 구조를 변경하기
 5. Repo의 모든 코드 변경을 Wiki에 복제하기 / 팀 공식 문서를 Wiki에 그대로 복제하기
-   (필요하면 `../oish-repo/...` 경로로 참조만 한다)
+   (필요하면 `../KDT-2-AI-Integrated-Project-Team5-AI/...` 경로로 참조만 한다)
 6. 리서치 결과를 자동으로 팀 Repo에 문서로 생성하기
    (Research → Wiki 저장 → 판단 → 필요한 코드만 구현)
 7. 잘못된 위치에 commit/push하기

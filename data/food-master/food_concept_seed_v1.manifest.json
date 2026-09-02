@@ -1,0 +1,10 @@
+{
+  "source": "K-FIND",
+  "source_dataset_version": "kfind_raw_food_observation_v1",
+  "food_concept_count": 1443,
+  "middle_category_concept_count": 997,
+  "representative_fallback_concept_count": 446,
+  "observation_count": 3704,
+  "mapped_observation_count": 3704,
+  "master_status": "hold"
+}

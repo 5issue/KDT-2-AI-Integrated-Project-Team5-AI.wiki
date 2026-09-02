@@ -1,0 +1,12 @@
+{
+  "goldset_version": "variant_food_mapping_goldset_v3_646",
+  "mapping_rule_version": [
+    "variant_food_mapping_v7"
+  ],
+  "target_variant_count": 646,
+  "confirmed_count": 646,
+  "label_sources": [
+    "data/food-master/variant_food_mapping_goldset_v3_150.csv",
+    "data/food-master/variant_food_mapping_review_remaining_v1.csv"
+  ]
+}

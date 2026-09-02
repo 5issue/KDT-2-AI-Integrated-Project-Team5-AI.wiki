@@ -1,0 +1,4 @@
+﻿parent_food_concept_id,parent_food_concept_name,child_food_concept_id,child_food_concept_name,relation_type,relation_status,review_basis,policy_rule_version
+738,쌀,7,멥쌀,IS_A,APPROVED,쌀 상위 Concept의 실제 매핑 child,food_concept_curated_v2
+738,쌀,28,찹쌀,IS_A,APPROVED,쌀 상위 Concept의 실제 매핑 child,food_concept_curated_v2
+738,쌀,27,백진주,IS_A,APPROVED,쌀 상위 Concept의 실제 매핑 child,food_concept_curated_v2

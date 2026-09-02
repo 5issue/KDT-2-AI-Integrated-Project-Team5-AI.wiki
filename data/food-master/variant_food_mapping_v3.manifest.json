@@ -1,0 +1,16 @@
+{
+  "rule_version": "variant_food_mapping_v7",
+  "scope_source": "data/food-master/food_master_scope_v1.parquet",
+  "scope_rule_version": "food_master_scope_v2",
+  "source_identity_resolution": "data/food-master/kfind_source_identity_resolution_v1.parquet",
+  "target_variant_count": 646,
+  "mapping_status_counts": {
+    "CANDIDATE": 646
+  },
+  "candidate_row_count": 646,
+  "attribute_row_count": 476,
+  "attribute_definition": "data/food-master/food_attribute_definition_v1.csv",
+  "attribute_policy": "data/food-master/food_group_attribute_policy_v1.csv",
+  "confirmed_mapping_count": 646,
+  "confirmed_goldset_source": "data/food-master/variant_food_mapping_goldset_v3_646.csv"
+}

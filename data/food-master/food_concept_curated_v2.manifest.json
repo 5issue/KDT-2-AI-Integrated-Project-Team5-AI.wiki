@@ -1,0 +1,8 @@
+{
+  "rule_version": "food_concept_curated_v2",
+  "concept_count": 738,
+  "representative_concept_count": 716,
+  "promoted_middle_concept_count": 21,
+  "logical_parent_concept_count": 1,
+  "size_facet_edge_count": 9
+}

@@ -1,0 +1,12 @@
+{
+  "rule_version": "kfind_source_identity_resolution_v1",
+  "source_dataset": "kfind_raw_food_observation_v1",
+  "representative_branch_count": 716,
+  "confirmed_unique_branch_count": 716,
+  "normalized_merge_branch_count": 2,
+  "internal_branch_code_count": 6,
+  "representative_code_collision_branch_count": 8,
+  "source_food_code_count": 3701,
+  "shared_same_path_source_food_code_count": 2,
+  "source_food_code_path_conflict_count": 0
+}

@@ -1,0 +1,63 @@
+{
+  "dataset": "cookrcp01_recipe_parser_v1",
+  "parser_version": "cookrcp01_recipe_parser_v1",
+  "source": "inbox/cookrcp01_all.json",
+  "source_sha256": "08c57cd975614571a6ae24cb9a5a4158ae88e9af115180d17434b299f469444c",
+  "source_recipe_count": 1156,
+  "component_row_count": 14085,
+  "alternative_option_row_count": 2,
+  "component_type_counts": {
+    "ALTERNATIVE_GROUP": 1,
+    "COMPOSITE_FORMULA_HOLD": 3,
+    "INGREDIENT": 13088,
+    "PARSE_HOLD": 3,
+    "RECIPE_LABEL": 8,
+    "SECTION_HEADER": 917,
+    "SERVING_META": 62,
+    "SOURCE_MISSING": 3
+  },
+  "quantity_parse_status_counts": {
+    "ABSENT": 50,
+    "APPROXIMATE": 203,
+    "EXPLICIT_UNIT": 12619,
+    "NOT_APPLICABLE": 993,
+    "UNIT_MISSING": 220
+  },
+  "parse_status_counts": {
+    "HOLD": 6,
+    "PARSED": 14076,
+    "SOURCE_MISSING": 3
+  },
+  "parse_hold_reason_counts": {
+    "EMPTY_INGREDIENT_SURFACE": 3,
+    "PLUS_COMPOSITE_EXPRESSION_UNRESOLVED": 3,
+    "SOURCE_INGREDIENT_TEXT_MISSING": 3
+  },
+  "goldset": {
+    "recipe_count": 50,
+    "component_row_count": 587,
+    "alternative_option_row_count": 2,
+    "primary_format_quotas": {
+      "SOURCE_MISSING": 3,
+      "HTML_BREAK": 5,
+      "BULLET_SECTION": 5,
+      "BRACKET_SECTION": 6,
+      "COLON_SECTION": 6,
+      "BARE_AMOUNT": 5,
+      "ALTERNATIVE_OR_MULTI": 3,
+      "APPROXIMATE_AMOUNT": 4,
+      "PARENTHESIZED_MEASURE": 7,
+      "PLAIN": 6
+    },
+    "sample_seed": "cookrcp01-recipe-parser-goldset-v1-50",
+    "review_status": "PENDING_HUMAN_REVIEW"
+  },
+  "acceptance_gate": {
+    "component_boundary_precision_min": 0.98,
+    "component_boundary_recall_min": 0.98,
+    "component_type_accuracy_min": 0.98,
+    "explicit_quantity_parse_accuracy_min": 0.95,
+    "all_source_recipes_represented": true
+  },
+  "food_master_dependency": false
+}

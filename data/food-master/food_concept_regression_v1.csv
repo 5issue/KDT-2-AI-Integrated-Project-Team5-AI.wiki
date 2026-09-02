@@ -1,0 +1,11 @@
+﻿case_id,input_name,expected_status,actual_status,expected_food_concept,actual_food_concepts,expected_evidence,actual_evidence,test_result
+rejae_doenjang,맛있는 재래식 된장 1kg,AUTO_ACCEPT,AUTO_ACCEPT,된장,된장,style=재래,style=재래,PASS
+fresh_sweet_potato,신선 고구마 1kg,AUTO_ACCEPT,AUTO_ACCEPT,고구마,고구마,,,PASS
+sweet_potato_starch,고구마 전분 400g,AUTO_ACCEPT,AUTO_ACCEPT,고구마 전분,고구마 전분,,,PASS
+corn_starch,옥수수 전분 400g,AUTO_ACCEPT,AUTO_ACCEPT,옥수수 전분,옥수수 전분,,,PASS
+joseon_radish_leaf,조선무 잎,HOLD_SOURCE_ANOMALY,HOLD_SOURCE_ANOMALY,,무,채소류 > 무청 > 조선무,variety=조선무|채소류 > 무청 > 조선무,PASS
+thin_noodle,옛날국수 소면 900g,AUTO_ACCEPT,AUTO_ACCEPT,소면,소면,,,PASS
+fresh_onion,친환경 양파 1kg,AUTO_ACCEPT,AUTO_ACCEPT,양파,양파,,,PASS
+onion_powder,양파가루 100g,AUTO_ACCEPT,AUTO_ACCEPT,양파 가루,양파 가루,,,PASS
+fresh_garlic,국산 마늘 200g,AUTO_ACCEPT,AUTO_ACCEPT,마늘,마늘,,,PASS
+garlic_powder,마늘가루 100g,AUTO_ACCEPT,AUTO_ACCEPT,마늘 가루,마늘 가루,,,PASS

@@ -1,0 +1,151 @@
+﻿review_no,variant_id,product_name,category_path,scope_class,scope_reason,mapping_status,machine_food_concepts,machine_source_paths,machine_facets,source_anomaly_conflicts,qualifier_conflicts,expected_food_concept,expected_source_path,expected_facets,expected_status,review_reason,reviewer
+1,10090270,[자연실록] 무항생제 닭 가슴살 500g,닭/오리고기 > 닭고기 > 무항생제 닭고기,livestock_egg_raw,축산·난류 원물 카테고리,CANDIDATE,닭고기,육류 > 닭고기,part=가슴(껍질 제거),,,392,육류 > 닭고기,part=가슴(껍질 제거),CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+2,10090273,[자연실록] 무항생제 닭 다리살 (정육) 500g,닭/오리고기 > 닭고기 > 무항생제 닭고기,livestock_egg_raw,축산·난류 원물 카테고리,CANDIDATE,닭고기,육류 > 닭고기,part=넓적다리,,,392,육류 > 닭고기,part=넓적다리,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+3,10059674,[KF365] 1등급 닭 가슴살 1kg (냉장),닭/오리고기 > 닭고기 > 일반등급 닭고기,livestock_egg_raw,축산·난류 원물 카테고리,CANDIDATE,닭고기,육류 > 닭고기,part=가슴(껍질 제거),,,392,육류 > 닭고기,part=가슴(껍질 제거),CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+4,10059673,[KF365] 1등급 닭 다리살 1kg (냉장),닭/오리고기 > 닭고기 > 일반등급 닭고기,livestock_egg_raw,축산·난류 원물 카테고리,CANDIDATE,닭고기,육류 > 닭고기,part=넓적다리,,,392,육류 > 닭고기,part=넓적다리,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+5,10056512,[KF365] 한돈 삼겹살 구이용 600g (냉장),돼지고기 > 국내산 돼지고기 > 한돈(백색돈),livestock_egg_raw,축산·난류 원물 카테고리,CANDIDATE,돼지고기,육류 > 돼지고기,origin=국내산|part=삼겹살,,,395,육류 > 돼지고기,origin=국내산|part=삼겹살,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+6,10027535,[성지농장] 동물복지 한돈 앞다리살 불고기용 300g (냉장),돼지고기 > 국내산 돼지고기 > 한돈(백색돈),livestock_egg_raw,축산·난류 원물 카테고리,CANDIDATE,돼지고기,육류 > 돼지고기,origin=국내산|part=앞다리(앞다리살),,,395,육류 > 돼지고기,origin=국내산|part=앞다리(앞다리살),CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+7,1000120374,[Kim's butcher] 호주산 앞다리 국거리 300g,수입육 > 수입산 소고기 > 호주산 (곡물비육),livestock_egg_raw,축산·난류 원물 카테고리,CANDIDATE,소고기,육류 > 소고기,origin=수입산,,,399,육류 > 소고기,origin=수입산,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+8,1000085403,[일상味소] 절단 국거리 200g,한우/육우 > 육우 > 육우,livestock_egg_raw,축산·난류 원물 카테고리,CANDIDATE,소고기,육류 > 소고기,cattle_type=육우,,,399,육류 > 소고기,cattle_type=육우,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+9,10063578,[KF365] 대추방울토마토 750g,과일/견과 > 국산과일 > 토마토,agricultural_raw,농산 원물 카테고리,CANDIDATE,방울토마토,채소류 > 토마토 > 방울토마토,variety=대추,,,240,채소류 > 토마토 > 방울토마토,variety=대추,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+10,10029438,[KF365] 방울토마토 500g,과일/견과 > 국산과일 > 토마토,agricultural_raw,농산 원물 카테고리,CANDIDATE,방울토마토,채소류 > 토마토 > 방울토마토,,,,240,채소류 > 토마토 > 방울토마토,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+11,10029436,[KF365] 완숙토마토 2kg,과일/견과 > 국산과일 > 토마토,agricultural_raw,농산 원물 카테고리,CANDIDATE,토마토,채소류 > 토마토,market_variant=완숙,,,241,채소류 > 토마토,market_variant=완숙,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+12,1000365250,[스윗볼] 망고향 스테비아 대추방울토마토 500g,과일/견과 > 국산과일 > 토마토,agricultural_raw,농산 원물 카테고리,CANDIDATE,방울토마토,채소류 > 토마토 > 방울토마토,variety=대추,,,240,채소류 > 토마토 > 방울토마토,variety=대추,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+13,1000365251,[스윗볼] 스테비아 대추방울토마토 500g,과일/견과 > 국산과일 > 토마토,agricultural_raw,농산 원물 카테고리,CANDIDATE,방울토마토,채소류 > 토마토 > 방울토마토,variety=대추,,,240,채소류 > 토마토 > 방울토마토,variety=대추,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+14,1000366209,[스윗볼] 스테비아 완숙토마토 1kg,과일/견과 > 국산과일 > 토마토,agricultural_raw,농산 원물 카테고리,CANDIDATE,토마토,채소류 > 토마토,market_variant=완숙,,,241,채소류 > 토마토,market_variant=완숙,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+15,1001378229,[컬리멤버스] 친환경 대추방울토마토 500g,과일/견과 > 국산과일 > 토마토,agricultural_raw,농산 원물 카테고리,CANDIDATE,방울토마토,채소류 > 토마토 > 방울토마토,variety=대추,,,240,채소류 > 토마토 > 방울토마토,variety=대추,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+16,1000220027,가바(GABA) 대추방울토마토 500g,과일/견과 > 국산과일 > 토마토,agricultural_raw,농산 원물 카테고리,CANDIDATE,방울토마토,채소류 > 토마토 > 방울토마토,variety=대추,,,240,채소류 > 토마토 > 방울토마토,variety=대추,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+17,1001495527,가바(GABA) 스테비아 대추방울토마토 500g,과일/견과 > 국산과일 > 토마토,agricultural_raw,농산 원물 카테고리,CANDIDATE,방울토마토,채소류 > 토마토 > 방울토마토,variety=대추,,,240,채소류 > 토마토 > 방울토마토,variety=대추,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+18,10072707,강원도 찰토마토 2kg,과일/견과 > 국산과일 > 토마토,agricultural_raw,농산 원물 카테고리,CANDIDATE,토마토,채소류 > 토마토,market_variant=찰,,,241,채소류 > 토마토,market_variant=찰,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+19,1001392266,대추방울토마토 1.5kg,과일/견과 > 국산과일 > 토마토,agricultural_raw,농산 원물 카테고리,CANDIDATE,방울토마토,채소류 > 토마토 > 방울토마토,variety=대추,,,240,채소류 > 토마토 > 방울토마토,variety=대추,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+20,10049265,대추방울토마토 1kg,과일/견과 > 국산과일 > 토마토,agricultural_raw,농산 원물 카테고리,CANDIDATE,방울토마토,채소류 > 토마토 > 방울토마토,variety=대추,,,240,채소류 > 토마토 > 방울토마토,variety=대추,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+21,1000127039,레드 송이 토마토 750g,과일/견과 > 국산과일 > 토마토,agricultural_raw,농산 원물 카테고리,CANDIDATE,토마토,채소류 > 토마토,market_variant=송이,,,241,채소류 > 토마토,market_variant=송이,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+22,10157163,맛나 대추방울토마토 750g,과일/견과 > 국산과일 > 토마토,agricultural_raw,농산 원물 카테고리,CANDIDATE,방울토마토,채소류 > 토마토 > 방울토마토,variety=대추,,,240,채소류 > 토마토 > 방울토마토,variety=대추,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+23,10136653,무농약 마틸다 토마토 1kg,과일/견과 > 국산과일 > 토마토,agricultural_raw,농산 원물 카테고리,CANDIDATE,토마토,채소류 > 토마토,,,,241,채소류 > 토마토,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+24,1001222124,무농약 토마토 1kg,과일/견과 > 국산과일 > 토마토,agricultural_raw,농산 원물 카테고리,CANDIDATE,토마토,채소류 > 토마토,,,,241,채소류 > 토마토,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+25,1001234462,스테비아 대추방울토마토 1kg,과일/견과 > 국산과일 > 토마토,agricultural_raw,농산 원물 카테고리,CANDIDATE,방울토마토,채소류 > 토마토 > 방울토마토,variety=대추,,,240,채소류 > 토마토 > 방울토마토,variety=대추,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+26,1000537254,스테비아 대추방울토마토 450g,과일/견과 > 국산과일 > 토마토,agricultural_raw,농산 원물 카테고리,CANDIDATE,방울토마토,채소류 > 토마토 > 방울토마토,variety=대추,,,240,채소류 > 토마토 > 방울토마토,variety=대추,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+27,10063690,완숙토마토 1kg,과일/견과 > 국산과일 > 토마토,agricultural_raw,농산 원물 카테고리,CANDIDATE,토마토,채소류 > 토마토,market_variant=완숙,,,241,채소류 > 토마토,market_variant=완숙,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+28,10063866,찰토마토 1.2kg,과일/견과 > 국산과일 > 토마토,agricultural_raw,농산 원물 카테고리,CANDIDATE,토마토,채소류 > 토마토,market_variant=찰,,,241,채소류 > 토마토,market_variant=찰,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+29,10000099,친환경 대추방울토마토 500g,과일/견과 > 국산과일 > 토마토,agricultural_raw,농산 원물 카테고리,CANDIDATE,방울토마토,채소류 > 토마토 > 방울토마토,variety=대추,,,240,채소류 > 토마토 > 방울토마토,variety=대추,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+30,10063864,칼라 대추 방울토마토 750g,과일/견과 > 국산과일 > 토마토,agricultural_raw,농산 원물 카테고리,CANDIDATE,방울토마토,채소류 > 토마토 > 방울토마토,variety=대추,,,240,채소류 > 토마토 > 방울토마토,variety=대추,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+31,10134096,[KF365] 밥상의 진미 쌀 10kg,쌀/잡곡 > 쌀 > 백미,agricultural_raw,농산 원물 카테고리,CANDIDATE,멥쌀,곡류 > 멥쌀,milling_form=백미,,,7,곡류 > 멥쌀,milling_form=백미,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+32,1000144508,[KF365] 밥상의 진미 쌀 4kg,쌀/잡곡 > 쌀 > 백미,agricultural_raw,농산 원물 카테고리,CANDIDATE,멥쌀,곡류 > 멥쌀,milling_form=백미,,,7,곡류 > 멥쌀,milling_form=백미,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+33,1000426165,[KF365] 유기농 백미 2kg,쌀/잡곡 > 쌀 > 백미,agricultural_raw,농산 원물 카테고리,CANDIDATE,멥쌀,곡류 > 멥쌀,milling_form=백미,,,7,곡류 > 멥쌀,milling_form=백미,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+34,1000426167,[KF365] 유기농 백미 4kg,쌀/잡곡 > 쌀 > 백미,agricultural_raw,농산 원물 카테고리,CANDIDATE,멥쌀,곡류 > 멥쌀,milling_form=백미,,,7,곡류 > 멥쌀,milling_form=백미,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+35,1000048866,[대한제일미] 시월미소미 쌀10kg,쌀/잡곡 > 쌀 > 백미,agricultural_raw,농산 원물 카테고리,CANDIDATE,멥쌀,곡류 > 멥쌀,milling_form=백미,,,7,곡류 > 멥쌀,milling_form=백미,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+36,1001107502,[로컬스톡] 유기농 백미 850g,쌀/잡곡 > 쌀 > 백미,agricultural_raw,농산 원물 카테고리,CANDIDATE,멥쌀,곡류 > 멥쌀,milling_form=백미,,,7,곡류 > 멥쌀,milling_form=백미,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+37,1000172736,[정미소] 고시히카리 쌀 2kg,쌀/잡곡 > 쌀 > 백미,agricultural_raw,농산 원물 카테고리,CANDIDATE,멥쌀,곡류 > 멥쌀,milling_form=백미,,,7,곡류 > 멥쌀,milling_form=백미,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+38,1000172738,[정미소] 고시히카리 쌀 4kg,쌀/잡곡 > 쌀 > 백미,agricultural_raw,농산 원물 카테고리,CANDIDATE,멥쌀,곡류 > 멥쌀,milling_form=백미,,,7,곡류 > 멥쌀,milling_form=백미,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+39,1001736369,[컬리멤버스][대한제일미]시월미소미 쌀10kg,쌀/잡곡 > 쌀 > 백미,agricultural_raw,농산 원물 카테고리,CANDIDATE,멥쌀,곡류 > 멥쌀,milling_form=백미,,,7,곡류 > 멥쌀,milling_form=백미,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+40,1001729426,달보드레쌀 10kg ,쌀/잡곡 > 쌀 > 백미,agricultural_raw,농산 원물 카테고리,CANDIDATE,멥쌀,곡류 > 멥쌀,milling_form=백미,,,7,곡류 > 멥쌀,milling_form=백미,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+41,10070409,달보드레쌀 4kg,쌀/잡곡 > 쌀 > 백미,agricultural_raw,농산 원물 카테고리,CANDIDATE,멥쌀,곡류 > 멥쌀,milling_form=백미,,,7,곡류 > 멥쌀,milling_form=백미,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+42,10053663,땅끝 해남 쌀 10kg,쌀/잡곡 > 쌀 > 백미,agricultural_raw,농산 원물 카테고리,CANDIDATE,멥쌀,곡류 > 멥쌀,milling_form=백미,,,7,곡류 > 멥쌀,milling_form=백미,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+43,1000118137,백진주 쌀 4kg,쌀/잡곡 > 쌀 > 백미,agricultural_raw,농산 원물 카테고리,CANDIDATE,백진주,곡류 > 찹쌀 > 백진주,,,,27,곡류 > 찹쌀 > 백진주,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+44,10051031,씻어나온 완전미 고시히카리 쌀 4kg,쌀/잡곡 > 쌀 > 백미,agricultural_raw,농산 원물 카테고리,CANDIDATE,멥쌀,곡류 > 멥쌀,milling_form=백미,,,7,곡류 > 멥쌀,milling_form=백미,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+45,10051037,영광 신동진 쌀 10kg,쌀/잡곡 > 쌀 > 백미,agricultural_raw,농산 원물 카테고리,CANDIDATE,멥쌀,곡류 > 멥쌀,milling_form=백미|variety=신동진,,,7,곡류 > 멥쌀,milling_form=백미|variety=신동진,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+46,10121007,유기농 담음 신동진 쌀 4kg,쌀/잡곡 > 쌀 > 백미,agricultural_raw,농산 원물 카테고리,CANDIDATE,멥쌀,곡류 > 멥쌀,milling_form=백미|variety=신동진,,,7,곡류 > 멥쌀,milling_form=백미|variety=신동진,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+47,10069524,유기농 백미 4kg,쌀/잡곡 > 쌀 > 백미,agricultural_raw,농산 원물 카테고리,CANDIDATE,멥쌀,곡류 > 멥쌀,milling_form=백미,,,7,곡류 > 멥쌀,milling_form=백미,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+48,10069526,유기농 백미 8kg,쌀/잡곡 > 쌀 > 백미,agricultural_raw,농산 원물 카테고리,CANDIDATE,멥쌀,곡류 > 멥쌀,milling_form=백미,,,7,곡류 > 멥쌀,milling_form=백미,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+49,11013779,유기농 하이아미쌀 1kg,쌀/잡곡 > 쌀 > 백미,agricultural_raw,농산 원물 카테고리,CANDIDATE,멥쌀,곡류 > 멥쌀,milling_form=백미|variety=하이아미,,,7,곡류 > 멥쌀,milling_form=백미|variety=하이아미,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+50,11013780,유기농 하이아미쌀 4kg,쌀/잡곡 > 쌀 > 백미,agricultural_raw,농산 원물 카테고리,CANDIDATE,멥쌀,곡류 > 멥쌀,milling_form=백미|variety=하이아미,,,7,곡류 > 멥쌀,milling_form=백미|variety=하이아미,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+51,10155330,저탄소 유기농 영호진미 쌀 4kg,쌀/잡곡 > 쌀 > 백미,agricultural_raw,농산 원물 카테고리,CANDIDATE,멥쌀,곡류 > 멥쌀,milling_form=백미|variety=영호진미,,,7,곡류 > 멥쌀,milling_form=백미|variety=영호진미,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+52,10155331,저탄소 유기농 하이아미 쌀 4kg,쌀/잡곡 > 쌀 > 백미,agricultural_raw,농산 원물 카테고리,CANDIDATE,멥쌀,곡류 > 멥쌀,milling_form=백미|variety=하이아미,,,7,곡류 > 멥쌀,milling_form=백미|variety=하이아미,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+53,10076503,씻어나온 무세찹쌀 1kg,쌀/잡곡 > 쌀 > 찹쌀,agricultural_raw,농산 원물 카테고리,CANDIDATE,찹쌀,곡류 > 찹쌀,wash_state=무세,,,28,곡류 > 찹쌀,wash_state=무세,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+54,10045661,유기농 백옥 찹쌀 500g,쌀/잡곡 > 쌀 > 찹쌀,agricultural_raw,농산 원물 카테고리,CANDIDATE,찹쌀,곡류 > 찹쌀,variety=백옥찰,,,28,곡류 > 찹쌀,variety=백옥찰,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+55,10099156,유기농 찹쌀 1.8kg,쌀/잡곡 > 쌀 > 찹쌀,agricultural_raw,농산 원물 카테고리,CANDIDATE,찹쌀,곡류 > 찹쌀,,,,28,곡류 > 찹쌀,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+56,10055306,찹쌀 2KG,쌀/잡곡 > 쌀 > 찹쌀,agricultural_raw,농산 원물 카테고리,CANDIDATE,찹쌀,곡류 > 찹쌀,,,,28,곡류 > 찹쌀,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+57,1001073141,7일 향미 현미 4kg ,쌀/잡곡 > 쌀 > 현미,agricultural_raw,농산 원물 카테고리,CANDIDATE,멥쌀,곡류 > 멥쌀,milling_form=현미,,,7,곡류 > 멥쌀,milling_form=현미,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+58,1000426169,[KF365] 유기농 현미 2kg,쌀/잡곡 > 쌀 > 현미,agricultural_raw,농산 원물 카테고리,CANDIDATE,멥쌀,곡류 > 멥쌀,milling_form=현미,,,7,곡류 > 멥쌀,milling_form=현미,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+59,1000172748,[정미소] 고시히카리 현미 2kg,쌀/잡곡 > 쌀 > 현미,agricultural_raw,농산 원물 카테고리,CANDIDATE,멥쌀,곡류 > 멥쌀,milling_form=현미,,,7,곡류 > 멥쌀,milling_form=현미,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+60,10055312,현미 2kg,쌀/잡곡 > 쌀 > 현미,agricultural_raw,농산 원물 카테고리,CANDIDATE,멥쌀,곡류 > 멥쌀,milling_form=현미,,,7,곡류 > 멥쌀,milling_form=현미,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+61,10054661,[KF365] 가지 2입,채소 > 과채류 > 가지,agricultural_raw,농산 원물 카테고리,CANDIDATE,가지,채소류 > 가지,,,,102,채소류 > 가지,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+62,1002030396,[제각각] 가지 3입,채소 > 과채류 > 가지,agricultural_raw,농산 원물 카테고리,CANDIDATE,가지,채소류 > 가지,,,,102,채소류 > 가지,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+63,1000178606,[제각각] 가지 5입,채소 > 과채류 > 가지,agricultural_raw,농산 원물 카테고리,CANDIDATE,가지,채소류 > 가지,,,,102,채소류 > 가지,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+64,1002020123,[컬리멤버스] KF365] 가지 2입,채소 > 과채류 > 가지,agricultural_raw,농산 원물 카테고리,CANDIDATE,가지,채소류 > 가지,,,,102,채소류 > 가지,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+65,1001371665,여주 가지 3입,채소 > 과채류 > 가지,agricultural_raw,농산 원물 카테고리,CANDIDATE,가지,채소류 > 가지,,,,102,채소류 > 가지,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+66,1001371666,여주 가지 5입,채소 > 과채류 > 가지,agricultural_raw,농산 원물 카테고리,CANDIDATE,가지,채소류 > 가지,,,,102,채소류 > 가지,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+67,10000147,친환경 가지 2입,채소 > 과채류 > 가지,agricultural_raw,농산 원물 카테고리,CANDIDATE,가지,채소류 > 가지,,,,102,채소류 > 가지,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+68,10054657,[KF365] 백다다기오이 3입,채소 > 과채류 > 오이,agricultural_raw,농산 원물 카테고리,CANDIDATE,오이,채소류 > 오이,,,,210,채소류 > 오이,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+69,1002030321,[제각각] 다다기오이 5입,채소 > 과채류 > 오이,agricultural_raw,농산 원물 카테고리,CANDIDATE,오이,채소류 > 오이,,,,210,채소류 > 오이,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+70,1000178604,[제각각] 백다다기오이 7입,채소 > 과채류 > 오이,agricultural_raw,농산 원물 카테고리,CANDIDATE,오이,채소류 > 오이,,,,210,채소류 > 오이,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+71,1001539645,[컬리멤버스] [KF365] 백다다기오이 3입,채소 > 과채류 > 오이,agricultural_raw,농산 원물 카테고리,CANDIDATE,오이,채소류 > 오이,,,,210,채소류 > 오이,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+72,1001371905,[프레팜] 스마트팜 백다다기오이 2입,채소 > 과채류 > 오이,agricultural_raw,농산 원물 카테고리,CANDIDATE,오이,채소류 > 오이,,,,210,채소류 > 오이,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+73,10060911,가시오이 2입,채소 > 과채류 > 오이,agricultural_raw,농산 원물 카테고리,CANDIDATE,오이,채소류 > 오이,,,,210,채소류 > 오이,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+74,1001328412,공주 오이 5입,채소 > 과채류 > 오이,agricultural_raw,농산 원물 카테고리,CANDIDATE,오이,채소류 > 오이,,,,210,채소류 > 오이,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+75,10040875,미니오이 10입,채소 > 과채류 > 오이,agricultural_raw,농산 원물 카테고리,CANDIDATE,오이,채소류 > 오이,size=mini,,,210,채소류 > 오이,size=mini,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+76,1000165816,미니오이 5입,채소 > 과채류 > 오이,agricultural_raw,농산 원물 카테고리,CANDIDATE,오이,채소류 > 오이,size=mini,,,210,채소류 > 오이,size=mini,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+77,10141775,백다다기오이 10입,채소 > 과채류 > 오이,agricultural_raw,농산 원물 카테고리,CANDIDATE,오이,채소류 > 오이,,,,210,채소류 > 오이,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+78,1002287531,상주 백침 다다기오이 5입,채소 > 과채류 > 오이,agricultural_raw,농산 원물 카테고리,CANDIDATE,오이,채소류 > 오이,,,,210,채소류 > 오이,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+79,1001201282,천안 아우내 백다다기오이 5입,채소 > 과채류 > 오이,agricultural_raw,농산 원물 카테고리,CANDIDATE,오이,채소류 > 오이,,,,210,채소류 > 오이,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+80,10060910,취청오이 2입,채소 > 과채류 > 오이,agricultural_raw,농산 원물 카테고리,CANDIDATE,오이,채소류 > 오이,,,,210,채소류 > 오이,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+81,1000171246,친환경 미니오이 5입,채소 > 과채류 > 오이,agricultural_raw,농산 원물 카테고리,CANDIDATE,오이,채소류 > 오이,size=mini,,,210,채소류 > 오이,size=mini,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+82,10000333,친환경 백다다기오이 2입,채소 > 과채류 > 오이,agricultural_raw,농산 원물 카테고리,CANDIDATE,오이,채소류 > 오이,,,,210,채소류 > 오이,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+83,10030559,[KF365] 애호박 1개,채소 > 과채류 > 호박,agricultural_raw,농산 원물 카테고리,CANDIDATE,애호박,채소류 > 호박 > 애호박,,,,252,채소류 > 호박 > 애호박,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+84,1002030399,[제각각] 애호박 1입,채소 > 과채류 > 호박,agricultural_raw,농산 원물 카테고리,CANDIDATE,애호박,채소류 > 호박 > 애호박,,,,252,채소류 > 호박 > 애호박,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+85,1000178608,[제각각] 애호박 3입,채소 > 과채류 > 호박,agricultural_raw,농산 원물 카테고리,CANDIDATE,애호박,채소류 > 호박 > 애호박,,,,252,채소류 > 호박 > 애호박,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+86,1001539649,[컬리멤버스] [KF365] 애호박 1개,채소 > 과채류 > 호박,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,252,채소류 > 호박 > 애호박,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+87,10000097,친환경 애호박 1개,채소 > 과채류 > 호박,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,252,채소류 > 호박 > 애호박,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+88,10026448,[KF365] 감자 1kg,채소 > 근채류 > 감자,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,37,감자 및 전분류 > 감자,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+89,10000069,[바름팜] 친환경 감자 600g,채소 > 근채류 > 감자,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,37,감자 및 전분류 > 감자,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+90,1001558183,[제각각] 감자 2kg,채소 > 근채류 > 감자,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,37,감자 및 전분류 > 감자,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+91,10070381,[팜송] 감자 2kg,채소 > 근채류 > 감자,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,37,감자 및 전분류 > 감자,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+92,1001544133,[팜송] 강원 고랭지 감자 1.5kg,채소 > 근채류 > 감자,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,37,감자 및 전분류 > 감자,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+93,1001912911,[팜송] 껍질째 통으로 먹기 좋은 알감자 800g ,채소 > 근채류 > 감자,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,37,감자 및 전분류 > 감자,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+94,1001365170,[팜송] 왕감자 1kg ,채소 > 근채류 > 감자,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,37,감자 및 전분류 > 감자,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+95,10049249,[팜송] 한끼 감자 300g,채소 > 근채류 > 감자,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,37,감자 및 전분류 > 감자,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+96,10153165,골든킹 감자 900g,채소 > 근채류 > 감자,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,37,감자 및 전분류 > 감자,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+97,1000242173,두백감자 1.2kg,채소 > 근채류 > 감자,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,37,감자 및 전분류 > 감자,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+98,1000242169,수미감자 1.2kg,채소 > 근채류 > 감자,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,37,감자 및 전분류 > 감자,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+99,10155333,친환경 깐 감자 300g,채소 > 근채류 > 감자,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,37,감자 및 전분류 > 감자,peel_state=깐,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+100,1000030901,한입 골든킹 감자 1.2kg,채소 > 근채류 > 감자,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,37,감자 및 전분류 > 감자,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+101,10026450,[KF365] 밤고구마 800g/봉,채소 > 근채류 > 고구마,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,256,채소류 > 고구마,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+102,10026449,[KF365] 호박고구마 800g/봉,채소 > 근채류 > 고구마,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,256,채소류 > 고구마,market_variant=호박고구마,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+103,10061435,[바름팜] 영암 꿀고구마 1kg ,채소 > 근채류 > 고구마,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,256,채소류 > 고구마,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+104,10049678,[바름팜] 영암 무농약 꿀고구마 1.5kg,채소 > 근채류 > 고구마,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,256,채소류 > 고구마,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+105,1001773389,[바름팜] 영암 무농약 꿀고구마 3kg,채소 > 근채류 > 고구마,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,256,채소류 > 고구마,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+106,10042798,[바름팜] 영암 한입 꿀고구마 800g,채소 > 근채류 > 고구마,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,256,채소류 > 고구마,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+107,1000178624,[제각각] 밤고구마 3kg,채소 > 근채류 > 고구마,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,256,채소류 > 고구마,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+108,1000178622,[제각각] 호박고구마 3kg,채소 > 근채류 > 고구마,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,256,채소류 > 고구마,market_variant=호박고구마,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+109,1001964461,[팜송] 당진 황토 꿀고구마 1kg,채소 > 근채류 > 고구마,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,256,채소류 > 고구마,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+110,10100707,꿀 밤고구마 3kg,채소 > 근채류 > 고구마,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,256,채소류 > 고구마,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+111,1000441194,달콤쫀득 호박고구마 1.5kg,채소 > 근채류 > 고구마,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,256,채소류 > 고구마,market_variant=호박고구마,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+112,1000877579,더 달달한 세척 꿀밤고구마 5kg 특상 (꿀밤고구마5kg특상),채소 > 근채류 > 고구마,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,256,채소류 > 고구마,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+113,10062094,더 달콤한 무농약 숙성 고구마 1.5kg,채소 > 근채류 > 고구마,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,256,채소류 > 고구마,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+114,10048209,무농약 고구마로 만든 부드러운 달구마,채소 > 근채류 > 고구마,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,256,채소류 > 고구마,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+115,10114725,살살녹는 밤고구마 5kg,채소 > 근채류 > 고구마,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,256,채소류 > 고구마,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+116,10081019,영암 꿀 밤고구마 1.5kg ,채소 > 근채류 > 고구마,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,256,채소류 > 고구마,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+117,10061792,유기농 달수 고구마 1봉 800g,채소 > 근채류 > 고구마,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,256,채소류 > 고구마,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+118,1000030907,저탄소 인증 유기농 꿀 고구마,채소 > 근채류 > 고구마,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,256,채소류 > 고구마,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+119,1000452725,진짜 촉촉한 호박고구마 5kg,채소 > 근채류 > 고구마,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,256,채소류 > 고구마,market_variant=호박고구마,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+120,1000079724,탑마루 꿀 밤고구마 1.5kg,채소 > 근채류 > 고구마,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,256,채소류 > 고구마,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+121,10095800,한입 꿀고구마 1kg ,채소 > 근채류 > 고구마,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,256,채소류 > 고구마,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+122,1002422440,[바름팜] 강원 고랭지 당근 1.5kg,채소 > 근채류 > 당근,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,129,채소류 > 당근,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+123,1001544135,[바름팜] 강원 고랭지 당근 800g,채소 > 근채류 > 당근,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,129,채소류 > 당근,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+124,1001380770,[바름팜] 넉넉하게 담은 흙당근 3kg,채소 > 근채류 > 당근,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,129,채소류 > 당근,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+125,1002185399,[바름팜] 밀양 세척당근 1kg,채소 > 근채류 > 당근,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,129,채소류 > 당근,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+126,1002156581,[바름팜] 밀양 흙당근 1.5kg,채소 > 근채류 > 당근,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,129,채소류 > 당근,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+127,1001214581,[바름팜] 밀양 흙당근 1kg ,채소 > 근채류 > 당근,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,129,채소류 > 당근,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+128,1002317902,[바름팜] 친환경 당근 1kg,채소 > 근채류 > 당근,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,129,채소류 > 당근,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+129,10000070,[바름팜] 친환경 당근 500g,채소 > 근채류 > 당근,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,129,채소류 > 당근,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+130,10063380,[바름팜] 친환경 세척 당근 500g,채소 > 근채류 > 당근,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,129,채소류 > 당근,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+131,10042158,[바름팜] 친환경 손질한 당근 200g,채소 > 근채류 > 당근,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,129,채소류 > 당근,trim_state=손질,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+132,1000178628,[제각각] 당근 2kg,채소 > 근채류 > 당근,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,129,채소류 > 당근,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+133,10049246,[팜송] 한끼 당근 1개,채소 > 근채류 > 당근,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,129,채소류 > 당근,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+134,10069375,국내산 세척당근 1kg,채소 > 근채류 > 당근,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,129,채소류 > 당근,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+135,1000400069,미니당근 300g,채소 > 근채류 > 당근,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,129,채소류 > 당근,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+136,10132954,주스용 세척 당근 1kg,채소 > 근채류 > 당근,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,129,채소류 > 당근,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+137,10049925,흙당근 1kg,채소 > 근채류 > 당근,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,129,채소류 > 당근,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+138,1001212826,[땅끝농협] 국산 다진마늘 지퍼팩 260g,채소 > 기타 채소 > 기타 채소,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,137,채소류 > 마늘,form=다진,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+139,11047692,[풀무원] 국산 다진마늘 150g,채소 > 기타 채소 > 기타 채소,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,137,채소류 > 마늘,form=다진,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+140,1002033641,[풀무원] 국산 다진마늘 550g,채소 > 기타 채소 > 기타 채소,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,137,채소류 > 마늘,form=다진,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+141,1001965624,[풀무원] 국산 다진마늘(용기형) 260g,채소 > 기타 채소 > 기타 채소,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,137,채소류 > 마늘,form=다진,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+142,11047693,[풀무원] 다진마늘 튜브 80g,채소 > 기타 채소 > 기타 채소,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,137,채소류 > 마늘,form=다진,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+143,11041252,[하선정] 다진마늘 150g,채소 > 기타 채소 > 기타 채소,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,137,채소류 > 마늘,form=다진,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+144,11041254,[하선정] 다진마늘 250g,채소 > 기타 채소 > 기타 채소,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,137,채소류 > 마늘,form=다진,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+145,1000383153,간편 파프리카 220g,채소 > 기타 채소 > 기타 채소,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,247,채소류 > 파프리카(착색단고추),,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+146,10058732,[KF365] 참타리 버섯 200g,채소 > 버섯류 > 느타리버섯,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,285,버섯류 > 느타리버섯,variety=참타리버섯,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+147,1001551031,[컬리멤버스] [KF365] 참타리 버섯 200g,채소 > 버섯류 > 느타리버섯,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,285,버섯류 > 느타리버섯,variety=참타리버섯,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+148,1000611124,쫄깃한 식감의 춘추 참타리 버섯 250g,채소 > 버섯류 > 느타리버섯,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,285,버섯류 > 느타리버섯,variety=참타리버섯,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+149,10073819,친환경 GAP 고기느타리 버섯 300g,채소 > 버섯류 > 느타리버섯,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,285,버섯류 > 느타리버섯,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27
+150,10151721,친환경 GAP 삼색 느타리버섯 1팩,채소 > 버섯류 > 느타리버섯,agricultural_raw,농산 원물 카테고리,CANDIDATE,,,,,,285,버섯류 > 느타리버섯,,CONFIRMED,사용자 일괄 검수 승인: 현재 제시 후보와 속성이 정답,user_bulk_approval_2026-08-27

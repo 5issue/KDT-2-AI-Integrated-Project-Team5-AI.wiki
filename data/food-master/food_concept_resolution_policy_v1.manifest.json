@@ -1,0 +1,55 @@
+{
+  "rule_version": "food_concept_resolution_policy_v1",
+  "raw_observation_count": 3704,
+  "representative_branch_count": 716,
+  "representative_middle_edge_count": 997,
+  "representative_default_policy_counts": {
+    "R1": 32,
+    "R2": 32,
+    "R3": 2,
+    "R4": 34,
+    "R5": 31,
+    "R6": 585
+  },
+  "selected_for_poc_edge_count": 200,
+  "selected_for_poc_review_status_counts": {
+    "AUTO_PROPOSED": 101,
+    "HOLD": 64,
+    "HUMAN_APPROVED": 35
+  },
+  "assignment_review_status_counts": {
+    "AUTO_PROPOSED": 101,
+    "HOLD": 859,
+    "HUMAN_APPROVED": 37
+  },
+  "resolved_policy_counts": {
+    "R1": 77,
+    "R2": 57,
+    "R3": 4,
+    "R6": 859
+  },
+  "concept_action_counts": {
+    "COMPOSITE": 4,
+    "FACET": 77,
+    "HOLD": 859,
+    "PROMOTE_MIDDLE": 57
+  },
+  "regression_checks": {
+    "sweet_potato_variety": true,
+    "pumpkin_subtype": true,
+    "noodle_subtype": true,
+    "starch_composite": true,
+    "glass_noodle_composite": true,
+    "spinach_production": true,
+    "doenjang_style": true,
+    "soy_sauce_style": true,
+    "radish_path": true,
+    "radish_leaf_hold": true,
+    "romaine_identity": true,
+    "cherry_tomato_identity": true,
+    "rice_high_amylose_variety": true,
+    "rice_youngho_jinmi_variety": true,
+    "baekjinju_identity_exception": true,
+    "cham_tari_facet": true
+  }
+}
