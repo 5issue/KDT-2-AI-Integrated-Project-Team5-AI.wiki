@@ -32,12 +32,10 @@ Git, Github, Macbook terminal, ai coding tool (생략)
 파이썬 패키지 관리 시스템 uv와 ruff 등 린터, 포맷터는 프로젝트 설정 방법 [개발 환경 설정](Wiki_Setup) 참조
 
 #### 백엔드
-* [Nginx](Wiki_BE_Nginx)
 * [Fastapi](Wiki_BE_Fastapi)
 * [Postgresql](Wiki_BE_Postgresql)
 * [Alembic](Wiki_BE_Alembic)
-* [Prometheus, Grafana](Wiki_BE_Monitoring)
-* [부하테스트 Locust](Wiki_BE_Locust)
+* [Neon](Wiki_Neon)
 
 #### 클라우드 네이티브
 * [가상화, 컨테이너, Docker](Wiki_Docker)
