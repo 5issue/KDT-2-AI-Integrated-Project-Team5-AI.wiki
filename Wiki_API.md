@@ -1,1 +1,1 @@
-TODO: AI 서빙용 API 관련 문서화
+https://app.notion.com/p/1179e3e335cc82e4a85a8153d1ca01d0?v=ae49e3e335cc82f4a3fb880e1cc775df
