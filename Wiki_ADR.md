@@ -26,9 +26,9 @@
 
 프로젝트 간 중요한 기술적 결정사항은 최대한 기록한다. 또는 노션 링크라도 기록
 
-# A. 저장소 및 인프라
+# A. AI BACKEND DATABASE
 
-* [AI Infra and Storage](Wiki_AI_INFRA_ADR)
+* [AI BACKEND DATABASE](Wiki_AI_DATABASE_ADR)
 
 # AI RAG
 
